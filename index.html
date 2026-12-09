@@ -391,11 +391,21 @@
 
 <style>@media(min-width:901px){ .hero-text{ padding-top:80px !important; } }</style>
 
+<style>
+  .hero-rings { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+  .hero-rings span { position:absolute; border-radius:50%; border:1px solid rgba(71,77,115,0.17); }
+</style>
+
 <!-- ════════════════════════════════════════════
      01 — HERO (light)
      ════════════════════════════════════════════ -->
 <section class="hero-inner" style="display:grid; grid-template-columns:1fr 1fr; min-height:72vh; position:relative; background:var(--white); overflow:hidden;">
   <div class="hero-grain"></div>
+  <div class="hero-rings" aria-hidden="true">
+    <span data-speed="0.20" style="width:700px; height:700px; top:-250px; left:-200px;"></span>
+    <span data-speed="0.36" style="width:440px; height:440px; top:-110px; left:-50px; border-color:rgba(71,77,115,0.11);"></span>
+    <span data-speed="0.13" style="width:560px; height:560px; bottom:-320px; left:34%; border-color:rgba(71,77,115,0.13);"></span>
+  </div>
 
   <div class="hero-text" style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; padding:0 64px 80px 64px;">
 
@@ -412,10 +422,31 @@
     </div>
   </div>
 
-  <div style="position:relative; overflow:hidden; min-height:380px; display:flex; align-items:center; justify-content:center; padding:32px 48px;">
+  <div style="position:relative; z-index:1; overflow:hidden; min-height:380px; display:flex; align-items:center; justify-content:center; padding:32px 48px;">
     <img src="deramo-hero.webp" alt="Deramo Orthopaedics website, designed and built by Simple Rabbit" style="max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; display:block;">
   </div>
 </section>
+<!-- HERO RINGS PARALLAX -->
+<script>
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var rings = document.querySelectorAll('.hero-rings span');
+  if(!rings.length) return;
+  var ticking = false;
+  function update(){
+    var y = window.scrollY || window.pageYOffset || 0;
+    for (var i=0; i<rings.length; i++){
+      var s = parseFloat(rings[i].getAttribute('data-speed')) || 0.2;
+      rings[i].style.transform = 'translate3d(0,' + (y * s) + 'px,0)';
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(update); ticking = true; }
+  }, {passive:true});
+  update();
+})();
+</script>
 
 <!-- ════════════════════════════════════════════
      03 — AS FEATURED IN (light)
@@ -432,6 +463,9 @@
       <a href="https://citylifestyle.com/articles/hopping-toward-success" target="_blank" rel="noopener" aria-label="City Lifestyle" style="display:block; opacity:0.45; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.45'">
         <img src="social-proof/pascack-valley-city-lifestyle.png" alt="Pascack Valley City Lifestyle" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
       </a>
+      <div aria-label="Northern Highlands City Lifestyle" style="display:block; opacity:0.45;">
+        <img src="social-proof/northern-highlands-city-lifestyle.png" alt="Northern Highlands City Lifestyle" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
+      </div>
       <a href="https://youtu.be/byNjrmPNz8M?si=W_EjthPGU_f1r8Xa" target="_blank" rel="noopener" aria-label="Local Biz Cast" style="display:block; opacity:0.45; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.45'">
         <img src="social-proof/local-biz-cast.png" alt="Local Biz Cast" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
       </a>
