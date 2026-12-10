@@ -46,6 +46,9 @@ RewriteRule ^playbook/?$ /fully-booked [R=301,L]
 # --- /apply page removed → merged into /contact (which now has the calendar) ---
 RewriteRule ^apply(\.html)?/?$ /contact [R=301,L]
 
+# --- Renamed: why-choose-us → why-choose-simple-rabbit ---
+RewriteRule ^why-choose-us(\.html)?/?$ /why-choose-simple-rabbit [R=301,L]
+
 # --- /services page removed → redirect it and its former sub-page URLs ---
 RewriteRule ^services/?$ / [R=301,L]
 RewriteRule ^website-design/?$ /functional-medicine-website-design [R=301,L]
