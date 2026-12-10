@@ -49,7 +49,7 @@
       /* Shared */
       --accent:   #AA737D;
       --mid-vt:   #B0B5D0;
-      --rule-dk:  rgba(0,0,0,0.10);
+      --rule-dk:  #0A0905;
       --rule-vt:  rgba(255,255,255,0.10);
       --rule-lt:  rgba(255,255,255,0.12);
       --font-d:   'Instrument Serif', Georgia, serif;
@@ -125,7 +125,7 @@
     .label {
       font-family: var(--font-b); font-size: 13px; font-weight: 700;
       letter-spacing: 2.5px; text-transform: uppercase;
-      color: var(--mid-lt); display: block; margin-bottom: 20px;
+      color:var(--black); display: block; margin-bottom: 20px;
     }
     .label-accent { color: var(--accent); }
     .label-vt { color: var(--mid-vt); }
@@ -133,7 +133,7 @@
     /* ── SECTION NUMBERS ── */
     .sec-num {
       font-family: var(--font-b); font-size: 13px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase; color: var(--mid-lt);
+      letter-spacing: 2px; text-transform: uppercase; color:var(--black);
     }
     .sec-num-vt { color: var(--mid-vt); }
 
@@ -403,11 +403,11 @@
     <span data-speed="0.13" style="width:600px; height:600px; bottom:-340px; left:-200px; border-color:rgba(71,77,115,0.13);"></span>
   </div>
 
-  <div class="hero-text" style="position:relative; z-index:1; width:100%; max-width:1280px; margin:0 auto; padding:64px;">
+  <div class="hero-text" style="position:relative; z-index:1; width:100%; max-width:none; margin:0 auto; padding:64px;">
 
     <div class="hero-eyebrow" style="display:flex; align-items:center; gap:18px; margin-bottom:40px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">Simple Rabbit &middot; Design Studio</span>
-      <span class="hero-eyebrow-line" style="flex:1; max-width:200px; height:1px; background:rgba(0,0,0,0.20);"></span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Simple Rabbit &middot; Design Studio</span>
+      <span class="hero-eyebrow-line" style="flex:1; max-width:200px; height:1px; background:var(--black);"></span>
     </div>
 
     <h1 class="hero-h1" style="font-family:var(--font-d); font-size:clamp(44px,6.8vw,104px); line-height:0.95; letter-spacing:-3px; color:var(--black); font-weight:300; margin-bottom:44px;">
@@ -424,7 +424,7 @@
 </section>
 
 <!-- AS FEATURED IN (full-width strip, under hero) -->
-<section class="reveal px-lg" style="padding:24px 64px; background:#f9f9f9; border-top:1px solid rgba(0,0,0,0.16); border-bottom:1px solid rgba(0,0,0,0.16);">
+<section class="reveal px-lg" style="padding:24px 64px; background:#f9f9f9; border-top:1px solid var(--black); border-bottom:1px solid var(--black);">
   <div style="display:flex; align-items:center; justify-content:center; gap:24px 44px; flex-wrap:wrap; max-width:1180px; margin:0 auto;">
     <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black); white-space:nowrap;">As featured in</span>
     <a href="https://bergenmama.com/article/spotlight-bergen-mamas-who-can-help-you-grow-your-business" target="_blank" rel="noopener" aria-label="Bergen Mama" style="display:block; opacity:1; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.55'" onmouseout="this.style.opacity='1'">
@@ -450,12 +450,12 @@
   }
 </style>
 <section class="px-lg reveal" style="background:#f9f9f9; padding:120px 64px; border-bottom:1px solid var(--rule-dk);">
-  <div class="hp-about-grid" style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:start;">
+  <div class="hp-about-grid" style="max-width:none; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:start;">
 
     <div>
       <div style="display:flex; align-items:center; gap:16px; margin-bottom:30px;">
-        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">The studio</span>
-        <span style="flex:1; max-width:160px; height:1px; background:rgba(0,0,0,0.20);"></span>
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">The studio</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
       </div>
       <h2 style="font-family:var(--font-d); font-size:clamp(32px,3.8vw,60px); line-height:1.02; letter-spacing:-1.8px; font-weight:300; color:var(--black);">
         One studio for the website, the brand, and the marketing behind it.
@@ -510,7 +510,7 @@
   }
 </style>
 <section id="acrr" class="reveal px-lg" style="padding:120px 64px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
 
     <div style="margin:0 0 64px;">
       <span style="display:inline-block; font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:6px;">What I do</span>
@@ -639,7 +639,7 @@
 
 <!-- APPROACH (off-center editorial, mirrored) -->
 <style>
-  .hp-appr-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:72px; align-items:start; max-width:1280px; margin:0 auto; }
+  .hp-appr-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:72px; align-items:start; max-width:none; margin:0 auto; }
   @media (max-width:860px){
     .hp-appr-grid { grid-template-columns:1fr !important; gap:34px !important; }
     .hp-appr-grid .hp-about-body { padding-top:0 !important; }
@@ -657,8 +657,8 @@
 
     <div class="hp-appr-head">
       <div style="display:flex; align-items:center; gap:16px; margin-bottom:30px;">
-        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">The approach</span>
-        <span style="flex:1; max-width:160px; height:1px; background:rgba(0,0,0,0.20);"></span>
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">The approach</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
       </div>
       <h2 style="font-family:var(--font-d); font-size:clamp(32px,3.8vw,60px); line-height:1.02; letter-spacing:-1.8px; font-weight:300; color:var(--black);">
         Design and conversion get equal weight.
@@ -673,7 +673,7 @@
      08 — CASE STUDIES (light)
      ════════════════════════════════════════════ -->
 <section class="reveal px-lg" style="padding:112px 64px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
 
     <div style="margin-bottom:56px;">
       <h2 style="font-family:var(--font-b); font-size:clamp(44px,6.5vw,104px); line-height:0.92; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--black); margin:0 0 14px;">
@@ -728,7 +728,13 @@
 <!-- ════════════════════════════════════════════
      CLOSING CTA (image + overlay)
      ════════════════════════════════════════════ -->
-<section class="reveal" style="position:relative; padding:120px 64px; background-image:linear-gradient(rgba(10,9,5,0.72), rgba(10,9,5,0.72)), url('book-call-cta.jpg'); background-size:cover; background-position:center; text-align:center;">
+<style>
+  @media (max-width:600px){
+    .cta-cal-section{ padding-left:12px !important; padding-right:12px !important; padding-top:72px !important; padding-bottom:72px !important; }
+    .cta-cal-section .cta-cal-embed{ padding:5px !important; max-width:none !important; }
+  }
+</style>
+<section class="reveal cta-cal-section" style="position:relative; padding:120px 64px; background-image:linear-gradient(rgba(10,9,5,0.72), rgba(10,9,5,0.72)), url('book-call-cta.jpg'); background-size:cover; background-position:center; text-align:center;">
   <div style="max-width:900px; margin:0 auto; position:relative; z-index:1;">
     <h2 style="font-family:var(--font-b); font-size:clamp(52px,8vw,120px); line-height:0.92; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--white); margin:0 0 24px;">
       Book a call

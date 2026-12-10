@@ -43,7 +43,7 @@
       --mid-lt:   #7A756E;
       --accent:   #AA737D;
       --mid-vt:   #B0B5D0;
-      --rule-dk:  rgba(0,0,0,0.10);
+      --rule-dk:  #0A0905;
       --rule-lt:  rgba(255,255,255,0.12);
       --font-d:   'Instrument Serif', Georgia, serif;
       --font-b:   'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif;
@@ -173,7 +173,7 @@
 
     <!-- Section marker -->
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:72px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">Contact</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">Contact</span>
       <div style="flex:1; height:1px; background:var(--rule-dk); position:relative; top:-4px;"></div>
     </div>
 
@@ -193,14 +193,14 @@
     </div>
 
     <!-- Two columns -->
-    <div class="contact-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:96px; align-items:start;">
+    <div style="max-width:720px;">
 
-      <!-- LEFT: contact info -->
+      <!-- contact info -->
       <div>
 
         <!-- Contact details -->
         <div style="padding-top:0; border-top:none;">
-          <p style="font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt); font-family:var(--font-b); margin-bottom:20px;">Or reach out directly</p>
+          <p style="font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black); font-family:var(--font-b); margin-bottom:20px;">Or reach out directly</p>
 
           <a href="mailto:hello@simplerabbit.studio" style="font-size:17px; font-family:var(--font-b); color:var(--black); border-bottom:1px solid var(--accent); padding-bottom:2px; display:inline-block; margin-bottom:36px; transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--black)'">hello@simplerabbit.studio</a>
 
@@ -211,36 +211,6 @@
             <a href="https://simplerabbit.myflodesk.com/newsletter" target="_blank" style="font-size:13px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--mid-lt); font-family:var(--font-b); transition:color 0.2s;" onmouseover="this.style.color='var(--black)'" onmouseout="this.style.color='var(--mid-lt)'">Newsletter</a>
           </div>
         </div>
-      </div>
-
-      <!-- RIGHT: Contact form -->
-      <div class="form-col" style="background:#f9f9f9; padding:56px 48px;">
-        <p style="font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt); font-family:var(--font-b); margin-bottom:8px;">Send a message</p>
-        <h2 style="font-family:var(--font-d); font-size:clamp(24px,2vw,32px); line-height:1.15; letter-spacing:-0.5px; font-weight:300; color:var(--black); margin-bottom:40px;">
-          Have a question first?<br>I&rsquo;ll get back to you within one business day.
-        </h2>
-
-        <form action="https://formspree.io/f/mojndlrg" method="POST">
-          <input type="hidden" name="_next" value="https://simplerabbit.studio/thank-you">
-
-          <div class="form-row" style="display:grid; grid-template-columns:1fr 1fr; gap:0 32px;">
-            <div class="form-group">
-              <label class="form-label" for="cf-name">Your name</label>
-              <input class="form-input" type="text" id="cf-name" name="name" placeholder="Jane Smith" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="cf-email">Email address</label>
-              <input class="form-input" type="email" id="cf-email" name="email" placeholder="jane@yourbusiness.com" required>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="cf-message">Your message</label>
-            <textarea class="form-input" id="cf-message" name="message" placeholder="Tell me a bit about your business and what you&rsquo;re looking for..." required></textarea>
-          </div>
-
-          <button type="submit" class="btn-dk">Send Message &rarr;</button>
-        </form>
       </div>
 
     </div>

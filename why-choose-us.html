@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3NSS9Z26P"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W3NSS9Z26P');</script>
-  <title>How I Work | Simple Rabbit</title>
+  <title>Why Choose Simple Rabbit | Website Designer in Bergen County, NJ</title>
   <meta name="description" content="How Simple Rabbit works, and what makes it different: custom websites, never templated, one person start to finish, built to be found on Google, and cared for long after launch. A specialty in private-pay functional medicine and women's health practices.">
-  <link rel="canonical" href="https://simplerabbit.studio/how-i-work">
-  <meta property="og:title" content="How I Work | Simple Rabbit">
-  <meta property="og:description" content="Custom, never templated. One person start to finish. Built to be found. Cared for long after launch. Here is how the work goes, and what makes it different.">
+  <link rel="canonical" href="https://simplerabbit.studio/why-choose-us">
+  <meta property="og:title" content="Why Choose Simple Rabbit">
+  <meta property="og:description" content="One person, start to finish. I design and build every website myself, one build at a time, and stay on to care for it after launch.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://simplerabbit.studio/how-i-work">
-  <meta property="og:image" content="https://simplerabbit.studio/hero-Leann.jpg">
+  <meta property="og:url" content="https://simplerabbit.studio/why-choose-us">
+  <meta property="og:image" content="https://simplerabbit.studio/hero-leann-2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/jpeg" href="favicon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,7 +45,7 @@
       --mid-lt:   #7A756E;
       --accent:   #AA737D;
       --mid-vt:   #B0B5D0;
-      --rule-dk:  rgba(0,0,0,0.10);
+      --rule-dk:  #0A0905;
       --rule-vt:  rgba(255,255,255,0.10);
       --rule-lt:  rgba(255,255,255,0.12);
       --font-d:   'Instrument Serif', Georgia, serif;
@@ -115,7 +115,7 @@
     /* ── LABELS ── */
     .sec-num {
       font-family: var(--font-b); font-size: 13px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase; color: var(--mid-lt);
+      letter-spacing: 2px; text-transform: uppercase; color:var(--black);
     }
     .sec-num-vt { color: var(--mid-vt); }
 
@@ -183,7 +183,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://simplerabbit.studio/how-i-work",
+    "url": "https://simplerabbit.studio/why-choose-us",
     "name": "How I Work | Simple Rabbit",
     "description": "How Simple Rabbit works and what makes it different: custom websites, never templated, one person start to finish, built to be found on Google, and cared for long after launch."
   }
@@ -213,180 +213,228 @@
 
 
 <!-- ════════════════════════════════════════════
-     01 — HERO (dark)
+     WHY CHOOSE US
      ════════════════════════════════════════════ -->
 <style>
-  .hiw-hero { position:relative; background:#2D3154; border-bottom:1px solid var(--rule-vt); overflow:hidden; }
-  .hiw-rings { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
-  .hiw-rings span { position:absolute; border-radius:50%; border:1px solid rgba(255,255,255,0.11); }
-  .hiw-grid { position:relative; z-index:1; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:center; padding:104px 64px; }
-  .hiw-eyebrow { font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--mid-vt); display:block; margin-bottom:26px; }
-  .hiw-lead { font-family:var(--font-b); font-size:clamp(15px,1.5vw,17px); font-weight:500; letter-spacing:0.4px; color:rgba(255,255,255,0.62); margin-bottom:12px; }
-  .hiw-h1 { font-family:var(--font-d); font-size:clamp(50px,6.4vw,94px); line-height:0.92; letter-spacing:-2.5px; font-weight:300; color:#fff; margin-bottom:30px; }
-  .hiw-sub { font-size:18px; line-height:1.7; color:rgba(255,255,255,0.72); max-width:480px; margin-bottom:40px; }
-  .hiw-photo { position:relative; aspect-ratio:4/5; overflow:hidden; border-radius:5px; box-shadow:0 30px 60px rgba(0,0,0,0.38); }
-  .hiw-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
-  .hiw-cta-row { display:flex; align-items:center; gap:28px; flex-wrap:wrap; }
-  .hiw-seework { font-family:var(--font-b); font-size:14px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:#fff; border-bottom:1px solid rgba(255,255,255,0.4); padding-bottom:3px; transition:border-color 0.2s; }
-  .hiw-seework:hover { border-bottom-color:#fff; }
-  .hiw-btn-wt { display:inline-block; background:var(--white); color:var(--black); padding:16px 44px; font-size:15px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; font-family:var(--font-b); transition:background 0.25s; }
-  .hiw-btn-wt:hover { background:#efe9e2; }
+  .wcu-hero { position:relative; background:#2D3154; border-bottom:1px solid var(--black); overflow:hidden; }
+  .wcu-hero .inner { position:relative; z-index:1; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:center; padding:104px 64px; }
+  .wcu-eyebrow { font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--mid-vt); display:block; margin-bottom:24px; }
+  .wcu-h1 { font-family:var(--font-d); font-size:clamp(40px,5.2vw,78px); line-height:0.98; letter-spacing:-2px; font-weight:300; color:#fff; margin:0 0 26px; }
+  .wcu-hero p.lead { font-size:18px; line-height:1.75; color:rgba(255,255,255,0.75); max-width:520px; margin:0 0 36px; }
+  .wcu-photo { aspect-ratio:4/5; overflow:hidden; border:1px solid rgba(255,255,255,0.22); }
+  .wcu-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
+  .wcu-btn-wt { display:inline-block; background:var(--white); color:var(--black); padding:16px 44px; font-size:15px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; font-family:var(--font-b); transition:background .25s; }
+  .wcu-btn-wt:hover { background:#efe9e2; }
+
+  .wcu-sec { background:#f9f9f9; border-bottom:1px solid var(--black); }
+  .wcu-grid { max-width:none; margin:0; display:grid; grid-template-columns:1fr 1fr; gap:clamp(40px,5vw,96px); align-items:center; padding:clamp(72px,8vw,120px) clamp(24px,5vw,80px); direction:rtl; }
+  .wcu-grid > div { direction:ltr; }
+  .wcu-eb { font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); display:block; margin-bottom:22px; }
+  .wcu-h2 { font-family:var(--font-d); font-size:clamp(32px,3.8vw,60px); line-height:1.02; letter-spacing:-1.8px; font-weight:300; color:var(--black); margin:0 0 24px; }
+  .wcu-text p { font-size:19px; line-height:1.8; color:var(--black); margin:0 0 18px; max-width:560px; }
+  .wcu-figure { aspect-ratio:4/3; overflow:hidden; border:1px solid var(--black); }
+  .wcu-figure img { width:100%; height:100%; object-fit:cover; display:block; }
+
+  .wcu-center { max-width:860px; margin:0 auto; padding:104px 64px; text-align:center; }
+  .wcu-center .wcu-h2 { margin-bottom:28px; }
+  .wcu-center p { font-size:19px; line-height:1.8; color:var(--black); margin:0 auto 18px; max-width:640px; }
+
+  .wcu-quote { margin:34px 0 0; padding:28px 0 0; border-top:1px solid var(--black); }
+  .wcu-quote p { font-family:var(--font-d); font-size:26px; line-height:1.25; letter-spacing:-0.4px; color:var(--black); margin:0 0 10px; max-width:none; }
+  .wcu-quote cite { font-family:var(--font-b); font-size:12px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; color:var(--black); font-style:normal; }
+
+  /* testimonials band */
+  .wcu-tband { background:#a6b7c2; padding:84px 0 92px; border-bottom:1px solid var(--black); position:relative; overflow:hidden; }
+  .wcu-ttitle { position:relative; z-index:0; font-family:var(--font-d); font-size:clamp(46px,9vw,150px); line-height:0.95; letter-spacing:-3px; font-weight:300; color:var(--white); text-align:center; margin:0; padding:0 24px; }
+  .wcu-tgrid { position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,1fr); gap:22px; max-width:1100px; margin:-30px auto 0; padding:0 64px; }
+  .wcu-tcard { background:var(--white); border:1px solid var(--black); padding:34px 30px; display:flex; flex-direction:column; }
+  .wcu-tcard .stars { color:var(--accent); letter-spacing:4px; font-size:15px; margin-bottom:16px; }
+  .wcu-tcard blockquote { font-family:var(--font-d); font-size:clamp(22px,1.9vw,28px); line-height:1.24; letter-spacing:-0.5px; color:var(--black); margin:0 0 20px; }
+  .wcu-tcard cite { font-family:var(--font-b); font-size:12px; font-weight:700; letter-spacing:1.8px; text-transform:uppercase; color:var(--black); font-style:normal; margin-top:auto; }
+  .wcu-tlink { text-align:center; margin-top:44px; position:relative; z-index:1; }
+  .wcu-tlink a { font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:3px; }
+
+  /* final cta */
+  .wcu-cta { position:relative; padding:120px 64px; text-align:center; background-image:linear-gradient(rgba(10,9,5,0.74), rgba(10,9,5,0.74)), url('book-call-cta.jpg'); background-size:cover; background-position:center; }
+  .wcu-cta .inner { position:relative; z-index:1; max-width:760px; margin:0 auto; }
+  .wcu-cta h2 { font-family:var(--font-b); font-size:clamp(40px,6vw,86px); line-height:0.95; letter-spacing:-2.5px; font-weight:700; text-transform:uppercase; color:#fff; margin:0 0 22px; }
+  .wcu-cta p { font-size:18px; line-height:1.7; color:rgba(255,255,255,0.88); margin:0 auto 34px; max-width:540px; font-family:var(--font-b); }
+  .wcu-cta .fine { font-size:15px; color:rgba(255,255,255,0.72); margin-top:30px; }
+  .wcu-cta .fine a { color:#fff; border-bottom:1px solid rgba(255,255,255,0.5); }
+
   @media (max-width:900px){
-    .hiw-grid { grid-template-columns:1fr; gap:40px; padding:80px 24px; }
-    .hiw-photo { max-width:420px; aspect-ratio:3/3.3; }
-    .hiw-sub { max-width:none; }
-  }
-  @media (max-width:600px){
-    .hiw-grid { padding:60px 24px; }
-    .hiw-h1 { font-size:clamp(44px,14vw,62px); }
-    .hiw-sub { font-size:16px; }
+    .wcu-hero .inner, .wcu-grid { grid-template-columns:1fr !important; gap:36px !important; padding:72px 24px !important; }
+    .wcu-photo { max-width:420px; }
+    .wcu-figure.on-top { order:-1; }
+    .wcu-tgrid { grid-template-columns:1fr; gap:16px; padding:0 24px; margin-top:-12px; }
+    .wcu-center { padding:72px 24px; }
+    .wcu-cta { padding:84px 24px; }
   }
 </style>
-<section class="hiw-hero">
-  <div class="hiw-rings" aria-hidden="true">
-    <span data-speed="0.22" style="width:720px; height:720px; top:-240px; right:-170px;"></span>
-    <span data-speed="0.38" style="width:460px; height:460px; top:-110px; right:-20px; border-color:rgba(255,255,255,0.07);"></span>
-    <span data-speed="0.14" style="width:560px; height:560px; bottom:-300px; left:-180px; border-color:rgba(255,255,255,0.08);"></span>
+
+<!-- 1 — HERO (big editorial, text over image) -->
+<style>
+  .wcu-hero2 { position:relative; min-height:92vh; display:flex; align-items:center; overflow:hidden; border-bottom:1px solid var(--black); background:#2D3154; }
+  .wcu-hero2 .bg { position:absolute; inset:0; z-index:0; }
+  .wcu-hero2 .bg img { width:100%; height:100%; object-fit:cover; object-position:center; display:block; }
+  .wcu-hero2 .bg::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,9,5,0.82) 0%, rgba(10,9,5,0.56) 42%, rgba(10,9,5,0.18) 100%); }
+  .wcu-hero2 .inner { position:relative; z-index:1; width:100%; max-width:none; margin:0 auto; padding:120px 64px; }
+  .wcu-hero2 .eb { font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:rgba(255,255,255,0.78); display:block; margin-bottom:28px; }
+  .wcu-hero2 h1 { font-family:var(--font-b); font-weight:700; text-transform:uppercase; font-size:clamp(54px,9.5vw,152px); line-height:0.86; letter-spacing:-3px; color:#fff; margin:0 0 22px; }
+  .wcu-hero2 h1 em { font-family:var(--font-d); font-style:italic; text-transform:none; font-weight:400; letter-spacing:-1px; }
+  .wcu-hero2 .hsub { font-family:var(--font-d); font-style:italic; font-size:clamp(22px,2.5vw,36px); line-height:1.18; color:#fff; margin:0 0 34px; max-width:16ch; }
+  .wcu-hero2 .lead { font-size:17px; line-height:1.7; color:rgba(255,255,255,0.82); max-width:470px; margin:0 0 36px; }
+  @media (max-width:900px){
+    .wcu-hero2 { min-height:auto; }
+    .wcu-hero2 .inner { padding:92px 24px; }
+    .wcu-hero2 .bg::after { background:linear-gradient(180deg, rgba(10,9,5,0.5) 0%, rgba(10,9,5,0.78) 100%); }
+  }
+</style>
+<section class="wcu-hero2 reveal">
+  <div class="bg"><img src="hero-leann-2.jpg" alt="Leann Frank, founder of Simple Rabbit"></div>
+  <div class="inner">
+    <span class="eb">Why Simple Rabbit</span>
+    <h1>You <em>work</em><br>with me.</h1>
+    <p class="hsub">From the first call to long after launch.</p>
+    <p class="lead">Simple Rabbit is a one-person studio. I design and build every website myself, take on one build at a time, and stay on to care for it after it goes live.</p>
+    <a class="wcu-btn-wt" href="/contact">Book a discovery call</a>
   </div>
-  <div class="hiw-grid">
+</section>
+
+<!-- 2 — ONE BUILD AT A TIME (image left) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-grid">
+    <div class="wcu-figure on-top">
+      <img src="previews/portfolio/pelvic-health-awareness.jpg" alt="Homepage of the Pelvic Health and Awareness website designed by Simple Rabbit">
+    </div>
+    <div class="wcu-text">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">One build at a time</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
+      </div>
+      <h2 class="wcu-h2">One website build at a time</h2>
+      <p>I typically take on one website build at a time, and I do it on purpose. When your project is the one I&rsquo;m working on, it gets my full attention. That&rsquo;s how most new websites are done in 2 to 4 weeks.</p>
+      <p>It also means you never wonder who is actually working on your site. Every page is designed and built by me, and every email you send comes back to me.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 — WEBSITE + BRAND (image right) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-grid">
+    <div class="wcu-text">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Website &amp; brand</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
+      </div>
+      <h2 class="wcu-h2">Your website and your brand, designed together</h2>
+      <p>I also do light branding work: wordmark logos (the text-based kind), color palettes, and typography.</p>
+      <p>When I design those alongside your website, everything you put out looks like one brand.</p>
+    </div>
+    <div class="wcu-figure">
+      <img src="previews/portfolio/lauren-goodwin-decorative-finishes.jpg" alt="Wordmark logo and matching homepage designed by Simple Rabbit">
+    </div>
+  </div>
+</section>
+
+<!-- 4 — LAUNCH DAY (image left) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-grid">
+    <div class="wcu-figure on-top">
+      <img src="previews/deramo-mockup-homepage.png" alt="A Simple Rabbit client website shown on desktop and mobile">
+    </div>
+    <div class="wcu-text">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Launch</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
+      </div>
+      <h2 class="wcu-h2">Launch day, handled</h2>
+      <p>Before your site goes live, I go through a launch checklist with you. Every page gets reviewed on desktop and mobile, and the contact form gets tested to make sure it reaches you. Page titles and descriptions are set for search, your domain gets connected, and if you&rsquo;re replacing an old site, the old pages get redirected.</p>
+      <p>Then we sign off together, so you know exactly what was delivered and what&rsquo;s next.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 — AFTER LAUNCH (image right, with quote) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-grid">
+    <div class="wcu-text">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">After launch</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
+      </div>
+      <h2 class="wcu-h2">I don&rsquo;t disappear after launch</h2>
+      <p>Your monthly care plan starts the day your site launches. Every care plan includes hosting, so you don&rsquo;t need to set up your own. I handle updates, security, backups, and changes on the site, so it doesn&rsquo;t fall out of date.</p>
+      <p>And if you want to keep growing on Google, I offer SEO starting at $1,200 a month.</p>
+      <div class="wcu-quote">
+        <p>&ldquo;I get so many clients now from the website search!&rdquo;</p>
+        <cite>Mona Perez</cite>
+      </div>
+    </div>
+    <div class="wcu-figure">
+      <img src="leann-articles.jpg" alt="Leann Frank working on a client website">
+    </div>
+  </div>
+</section>
+
+<!-- 6 — LOCAL (image left) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-grid">
+    <div class="wcu-figure on-top">
+      <img src="about-photo-1.jpg" alt="Leann Frank, a website designer based in Bergen County, NJ">
+    </div>
+    <div class="wcu-text">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Local</span>
+        <span style="flex:1; max-width:160px; height:1px; background:var(--black);"></span>
+      </div>
+      <h2 class="wcu-h2">Right here in Bergen County</h2>
+      <p>I&rsquo;m based in Bergen County, NJ, and I work with businesses remotely across the US. If you&rsquo;re local, there&rsquo;s a good chance we&rsquo;ll run into each other at a networking event.</p>
+      <p><a href="/about" style="font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:3px;">More about me</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 — GOOD FIT (centered) -->
+<section class="wcu-sec reveal">
+  <div class="wcu-center">
+    <span class="wcu-eb" style="text-align:center;">Good fit</span>
+    <h2 class="wcu-h2">Are we a good fit?</h2>
+    <p>I&rsquo;m a good fit if you&rsquo;re doing excellent work and your website doesn&rsquo;t show it yet, and you want someone who designs, builds, and looks after the site for you.</p>
+    <p>If you only need a basic informational website, I&rsquo;m probably not your best match. My work is built around getting you found and getting people to reach out, not brochure design.</p>
+  </div>
+</section>
+
+<!-- 8 — TESTIMONIAL (violet, about-page style) -->
+<section class="reveal" style="background:var(--bg-mid); padding:120px 64px; border-bottom:1px solid var(--black); position:relative; overflow:hidden;">
+  <div style="position:absolute; top:40px; left:56px; font-family:var(--font-d); font-size:240px; line-height:1; color:rgba(255,255,255,0.05); font-weight:300; pointer-events:none; user-select:none;">&ldquo;</div>
+  <div style="max-width:900px; margin:0 auto; position:relative; z-index:1;">
+    <div style="display:flex; align-items:center; gap:16px; margin-bottom:48px;">
+      <div style="flex:0 0 40px; height:1px; background:rgba(255,255,255,0.3);"></div>
+      <span style="font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,0.6); font-family:var(--font-b);">What clients say</span>
+    </div>
+
+    <blockquote style="font-family:var(--font-d); font-weight:300; color:#fff; margin:0 0 48px; font-size:clamp(24px,2.8vw,40px); line-height:1.3; letter-spacing:-0.6px;">
+      &ldquo;Leann took all my ideas and very specific requests and brought them to life in a way that truly reflects my voice and vision. She was responsive, creative, and professional, and made the whole process feel organized and enjoyable. I now have a website that feels like ME and represents the business I&rsquo;ve worked so hard to build.&rdquo;
+    </blockquote>
+
+    <hr style="border:none; border-top:1px solid rgba(255,255,255,0.3); margin:0 0 36px; width:64px;">
+
     <div>
-      <span class="hiw-eyebrow">How I work</span>
-      <p class="hiw-lead">You work with me, start to finish.</p>
-      <h1 class="hiw-h1">I will not<br>ghost you.</h1>
-      <p class="hiw-sub">Most web projects hand you a template, or pass you between people who never talk. Simple Rabbit works the opposite way. One person, fully custom, and it doesn&rsquo;t end at launch.</p>
-      <div class="hiw-cta-row">
-        <a href="/contact" class="hiw-btn-wt">Book a Call</a>
-        <a href="/portfolio" class="hiw-seework">See my work &rarr;</a>
-      </div>
-    </div>
-    <div class="hiw-photo">
-      <img src="about-photo-1.jpg" alt="Leann Frank presenting to a room">
+      <p style="font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#fff; margin:0 0 5px;">Jen Collard</p>
+      <p style="font-family:var(--font-b); font-size:14px; font-weight:400; letter-spacing:0.5px; color:rgba(255,255,255,0.72); margin:0 0 40px;">Pelvic Health and Awareness</p>
+      <a href="/case-studies" style="font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#fff; border-bottom:1px solid rgba(255,255,255,0.5); padding-bottom:3px;">See my case studies &rarr;</a>
     </div>
   </div>
 </section>
 
-
-<!-- ════════════════════════════════════════════
-     02 — WHAT MAKES ME DIFFERENT (white)
-     ════════════════════════════════════════════ -->
-<section class="px-lg reveal" style="padding:96px 64px; background:#f9f9f9;">
-  <div style="max-width:1100px; margin:0 auto;">
-
-    <div style="max-width:780px; margin-bottom:24px;">
-      <span class="sec-num" style="color:var(--accent);">What makes me different</span>
-      <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.6vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin-top:20px;">
-        The same things, every time.
-      </h2>
-    </div>
-
-    <div class="work-item">
-      <div class="work-num">01</div>
-      <div>
-        <h3 class="work-title">Custom, never templated.</h3>
-        <p class="work-desc">I design in whatever style and brand fits you, modern or classic, bold or understated. Built around your taste and your clients, not mine. See the range in my <a href="/portfolio" style="color:#474D73; border-bottom:1px solid #AA737D;">portfolio</a>.</p>
-      </div>
-    </div>
-
-    <div class="work-item">
-      <div class="work-num">02</div>
-      <div>
-        <h3 class="work-title">You work with me, not a team.</h3>
-        <p class="work-desc">One person designs it, builds it, and answers your emails. Nothing gets lost in a handoff.</p>
-      </div>
-    </div>
-
-    <div class="work-item">
-      <div class="work-num">03</div>
-      <div>
-        <h3 class="work-title">I know this world.</h3>
-        <p class="work-desc">Private-pay <a href="/functional-medicine-website-design" style="color:#474D73; border-bottom:1px solid #AA737D;">functional medicine</a> and <a href="/websites-for-womens-health-practices" style="color:#474D73; border-bottom:1px solid #AA737D;">women&rsquo;s health</a> practices, plus other good-fit service businesses. Not learning your industry on your dime.</p>
-      </div>
-    </div>
-
-    <div class="work-item">
-      <div class="work-num">04</div>
-      <div>
-        <h3 class="work-title">Built to be found.</h3>
-        <p class="work-desc">Local SEO is built in from day one, not sold to you later. The right clients find you when they search.</p>
-      </div>
-    </div>
-
-    <div class="work-item">
-      <div class="work-num">05</div>
-      <div>
-        <h3 class="work-title">Cared for, not abandoned.</h3>
-        <p class="work-desc">Launch day starts the relationship, it doesn&rsquo;t end it. I keep your site updated, backed up, and running.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ════════════════════════════════════════════
-     03 — HOW THE WORK GOES (violet)
-     ════════════════════════════════════════════ -->
-<section class="px-lg reveal" style="padding:100px 64px; background:var(--bg-mid); border-top:1px solid var(--rule-vt);">
-  <div style="max-width:900px; margin:0 auto;">
-
-    <div style="max-width:720px; margin-bottom:48px;">
-      <span class="sec-num sec-num-vt">The process</span>
-      <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.6vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:#fff; margin-top:20px;">
-        How the work goes.
-      </h2>
-    </div>
-
-    <div class="step">
-      <div class="step-num">1</div>
-      <div>
-        <h3 class="step-title">We talk.</h3>
-        <p class="step-desc">A short call about your business and what the site needs to do. If we&rsquo;re a fit, I&rsquo;ll tell you. If we&rsquo;re not, I&rsquo;ll tell you that too.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">2</div>
-      <div>
-        <h3 class="step-title">I design and build.</h3>
-        <p class="step-desc">A custom site, built around your real business and reviewed with you as it comes together. No surprises at the end.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">3</div>
-      <div>
-        <h3 class="step-title">We launch.</h3>
-        <p class="step-desc">SEO set up, forms tested, every page checked before it goes live.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">4</div>
-      <div>
-        <h3 class="step-title">I keep it running.</h3>
-        <p class="step-desc">Updates, security, backups, and small changes along the way. The care plan starts the day you launch.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ════════════════════════════════════════════
-     04 — CLOSING CTA (warm)
-     ════════════════════════════════════════════ -->
-<section class="px-lg reveal" style="padding:110px 64px; background:#f9f9f9; text-align:center; border-top:1px solid var(--rule-dk);">
-  <div style="max-width:720px; margin:0 auto;">
-    <h2 style="font-family:var(--font-d); font-size:clamp(32px,4vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin-bottom:24px;">
-      Curious what yours could look like?
-    </h2>
-    <p style="font-size:19px; line-height:1.6; color:var(--mid-lt); margin-bottom:40px;">
-      Let&rsquo;s talk about what your site could be doing for you.
-    </p>
-    <div style="display:flex; align-items:center; justify-content:center; gap:28px; flex-wrap:wrap;">
-      <a href="/contact" class="btn-dk">Book a Call</a>
-      <a href="/portfolio" style="font-family:var(--font-b); font-size:14px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid rgba(0,0,0,0.45); padding-bottom:3px;">See my work &rarr;</a>
-    </div>
+<!-- 9 — FINAL CTA (dark) -->
+<section class="wcu-cta reveal">
+  <div class="inner">
+    <h2>Ready for a website that matches the business?</h2>
+    <p>Let&rsquo;s talk about your business, what you want the website to do, and whether I&rsquo;m the right fit to build it.</p>
+    <a class="wcu-btn-wt" href="/contact">Book a discovery call</a>
+    <p class="fine">Not ready to book? Start with the <a href="/website-wellness-check">Website Wellness Check ($497)</a>, or email <a href="mailto:hello@simplerabbit.studio">hello@simplerabbit.studio</a></p>
   </div>
 </section>
 

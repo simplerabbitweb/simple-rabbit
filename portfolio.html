@@ -44,7 +44,7 @@
       --mid-lt:   #7A756E;
       --accent:   #AA737D;
       --mid-vt:   #B0B5D0;
-      --rule-dk:  rgba(0,0,0,0.10);
+      --rule-dk:  #0A0905;
       --rule-lt:  rgba(255,255,255,0.12);
       --font-d:   'Instrument Serif', Georgia, serif;
       --font-b:   'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif;
@@ -82,6 +82,7 @@
       background: transparent;
       margin-bottom: 16px;
       aspect-ratio: 4/3;
+      border: 1px solid var(--black);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -103,13 +104,13 @@
       color: var(--mid-lt);
       font-family: var(--font-b);
     }
-    .port-label { font-family: var(--font-b); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; display: block; text-align: center; }
-    .port-title { font-family: var(--font-d); font-size: 18px; font-weight: 400; letter-spacing: -0.3px; color: var(--black); text-align: center; }
+    .port-label { font-family: var(--font-b); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--black); margin-bottom: 8px; display: block; text-align: center; }
+    .port-title { font-family: var(--font-d); font-size: 24px; font-weight: 400; letter-spacing: -0.4px; color: var(--black); text-align: center; line-height: 1.15; }
     .port-cell { display: block; }
     .port-links { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
-    .port-links a { font-family: var(--font-b); font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 1px; transition: color 0.2s, border-color 0.2s; }
-    .port-links a:hover { color: var(--black); border-bottom-color: var(--accent); }
-    .port-links .sep { color: var(--mid-lt); font-size: 11px; opacity: 0.6; }
+    .port-links a { font-family: var(--font-b); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--black); text-decoration: none; border-bottom: 1px solid var(--black); padding-bottom: 1px; transition: opacity 0.2s; }
+    .port-links a:hover { opacity: 0.6; }
+    .port-links .sep { color: var(--black); font-size: 11px; opacity: 0.6; }
 
     @media (max-width: 1024px) { .port-section { padding: 64px 40px; } }
     @media (max-width: 900px) {
@@ -156,21 +157,21 @@
 
 <!-- PAGE HEADER -->
 <section style="padding:80px 64px 56px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:40px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">Selected Work</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">Selected Work</span>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
     </div>
-    <h1 style="font-family:var(--font-d); font-size:clamp(36px,5vw,68px); line-height:1.05; letter-spacing:-2px; font-weight:300; color:var(--black);">Design Portfolio</h1>
+    <h1 style="font-family:var(--font-b); font-size:clamp(40px,6vw,84px); line-height:0.95; letter-spacing:-2.5px; font-weight:700; text-transform:uppercase; color:var(--black);">Design Portfolio</h1>
   </div>
 </section>
 
 
 <!-- SECTION 1: WEBSITES -->
 <section class="port-section" style="background:#f9f9f9;">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:48px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">01</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">01</span>
       <h2 style="font-family:var(--font-d); font-size:clamp(26px,2.5vw,38px); font-weight:300; letter-spacing:-1px; color:var(--black);">Websites</h2>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
     </div>
@@ -185,7 +186,7 @@
           <span class="port-label">Custom wall finishes</span>
           <p class="port-title">Lauren Goodwin Decorative Finishes</p>
         </a>
-        <div class="port-links"><a href="https://goodwinfinishes.com.au" target="_blank" rel="noopener">Live website</a><span class="sep">|</span><a href="/blog/case-study-goodwin-finishes">Case study</a></div>
+        <div class="port-links"><a href="/blog/case-study-goodwin-finishes">Case study</a></div>
       </div>
 
       <div class="port-cell">
@@ -196,19 +197,7 @@
           <span class="port-label">Pelvic floor therapy</span>
           <p class="port-title">Pelvic Health &amp; Awareness</p>
         </a>
-        <div class="port-links"><a href="https://pelvichealthandawareness.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
-
-      <div class="port-cell">
-        <a href="https://dogrehabfinder.com" target="_blank" rel="noopener" class="port-item">
-          <div class="port-img">
-            <img src="previews/portfolio/dog-rehab-finder.jpg" alt="Dog Rehab Finder">
-          </div>
-          <span class="port-label">Canine Rehabilitation Directory</span>
-          <p class="port-title">Dog Rehab Finder</p>
-        </a>
-        <div class="port-links"><a href="https://dogrehabfinder.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://atlanticinsuranceagents.com" target="_blank" rel="noopener" class="port-item">
@@ -218,8 +207,7 @@
           <span class="port-label">Corporate Insurance Broker</span>
           <p class="port-title">Atlantic Insurance Agents</p>
         </a>
-        <div class="port-links"><a href="https://atlanticinsuranceagents.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://deramoortho.com" target="_blank" rel="noopener" class="port-item">
@@ -229,7 +217,7 @@
           <span class="port-label">Orthopaedic Surgeon &amp; Wellness Center</span>
           <p class="port-title">Deramo Orthopaedics</p>
         </a>
-        <div class="port-links"><a href="https://deramoortho.com" target="_blank" rel="noopener">Live website</a><span class="sep">|</span><a href="/blog/case-study-deramo-orthopaedics">Case study</a></div>
+        <div class="port-links"><a href="/blog/case-study-deramo-orthopaedics">Case study</a></div>
       </div>
 
       <div class="port-cell">
@@ -240,7 +228,7 @@
           <span class="port-label">Home organizing</span>
           <p class="port-title">The Home Refresh</p>
         </a>
-        <div class="port-links"><a href="https://thehomerefresh.com" target="_blank" rel="noopener">Live website</a><span class="sep">|</span><a href="/blog/case-study-the-home-refresh">Case study</a></div>
+        <div class="port-links"><a href="/blog/case-study-the-home-refresh">Case study</a></div>
       </div>
 
       <div class="port-cell">
@@ -251,7 +239,7 @@
           <span class="port-label">Menopause &amp; hormone practice</span>
           <p class="port-title">Milli Health &amp; Wellness</p>
         </a>
-        <div class="port-links"><a href="https://millihealthandwellness.com" target="_blank" rel="noopener">Live website</a><span class="sep">|</span><a href="/blog/case-study-milli-health-wellness">Case study</a></div>
+        <div class="port-links"><a href="/blog/case-study-milli-health-wellness">Case study</a></div>
       </div>
 
       <div class="port-cell">
@@ -262,8 +250,7 @@
           <span class="port-label">National Party Venue Directory</span>
           <p class="port-title">Parties in the USA</p>
         </a>
-        <div class="port-links"><a href="https://partiesintheusa.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://eventscustomtaylored.com" target="_blank" rel="noopener" class="port-item">
@@ -273,8 +260,7 @@
           <span class="port-label">Bespoke event planning</span>
           <p class="port-title">Events Custom Taylored</p>
         </a>
-        <div class="port-links"><a href="https://eventscustomtaylored.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://novateurstyle.com" target="_blank" rel="noopener" class="port-item">
@@ -284,8 +270,7 @@
           <span class="port-label">Luxury fashion stylist</span>
           <p class="port-title">Novateur Style</p>
         </a>
-        <div class="port-links"><a href="https://novateurstyle.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://reviveandbloomtherapy.com" target="_blank" rel="noopener" class="port-item">
@@ -295,8 +280,7 @@
           <span class="port-label">Women&rsquo;s psychotherapy</span>
           <p class="port-title">Revive &amp; Bloom</p>
         </a>
-        <div class="port-links"><a href="https://reviveandbloomtherapy.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://davidgileslaw.com" target="_blank" rel="noopener" class="port-item">
@@ -306,8 +290,7 @@
           <span class="port-label">Education attorney</span>
           <p class="port-title">Law Office of David R. Giles</p>
         </a>
-        <div class="port-links"><a href="https://davidgileslaw.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://thecallwithnancysabato.com" target="_blank" rel="noopener" class="port-item">
@@ -317,8 +300,7 @@
           <span class="port-label">Podcaster</span>
           <p class="port-title">The Call with Nancy Sabato</p>
         </a>
-        <div class="port-links"><a href="https://thecallwithnancysabato.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://innovativesoftware.solutions" target="_blank" rel="noopener" class="port-item">
@@ -328,8 +310,7 @@
           <span class="port-label">Shipping &amp; supply-chain software</span>
           <p class="port-title">Innovative Software Solutions</p>
         </a>
-        <div class="port-links"><a href="https://innovativesoftware.solutions" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-cell">
         <a href="https://braveshapes.com" target="_blank" rel="noopener" class="port-item">
@@ -339,8 +320,7 @@
           <span class="port-label">Book series</span>
           <p class="port-title">Brave Shapes</p>
         </a>
-        <div class="port-links"><a href="https://braveshapes.com" target="_blank" rel="noopener">Live website</a></div>
-      </div>
+        </div>
 
       <div class="port-item">
         <div class="port-img">
@@ -357,9 +337,9 @@
 
 <!-- SECTION 2: LOGOS & GRAPHICS -->
 <section class="port-section" style="background:#f9f9f9;">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:48px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">02</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">02</span>
       <h2 style="font-family:var(--font-d); font-size:clamp(26px,2.5vw,38px); font-weight:300; letter-spacing:-1px; color:var(--black);">Logos &amp; Graphics</h2>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
     </div>
@@ -391,9 +371,9 @@
 
 <!-- SECTION 3: STATIONERY -->
 <section class="port-section" style="background:#f9f9f9;">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:48px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">03</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">03</span>
       <h2 style="font-family:var(--font-d); font-size:clamp(26px,2.5vw,38px); font-weight:300; letter-spacing:-1px; color:var(--black);">Stationery</h2>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
     </div>
@@ -426,7 +406,7 @@
 
 <!-- SECTION 4: CLIENT REVIEWS -->
 <style>
-  .rev-cols { column-count:3; column-gap:28px; max-width:1280px; margin:0 auto; }
+  .rev-cols { column-count:3; column-gap:28px; max-width:none; margin:0 auto; }
   .rev-card { break-inside:avoid; -webkit-column-break-inside:avoid; background:var(--white); border:1px solid var(--rule-dk); border-radius:3px; padding:30px 30px 32px; margin:0 0 28px; }
   .rev-stars { color:var(--accent); letter-spacing:3px; font-size:14px; margin-bottom:16px; }
   .rev-text { font-family:var(--font-b); font-size:15px; line-height:1.65; color:rgba(10,9,5,0.80); margin:0 0 18px; }
@@ -436,9 +416,9 @@
   @media (max-width:600px){ .rev-cols{ column-count:1; } }
 </style>
 <section class="port-section" style="background:#f9f9f9;">
-  <div style="max-width:1280px; margin:0 auto;">
+  <div style="max-width:none; margin:0 auto;">
     <div style="display:flex; align-items:baseline; gap:24px; margin-bottom:48px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt);">04</span>
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">04</span>
       <h2 style="font-family:var(--font-d); font-size:clamp(26px,2.5vw,38px); font-weight:300; letter-spacing:-1px; color:var(--black);">What Clients Are Saying</h2>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
     </div>
