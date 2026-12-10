@@ -57,10 +57,20 @@ RewriteRule ^ongoing-support/?$ / [R=301,L]
 # --- Deleted blog posts → /articles ---
 RewriteRule ^blog/nj-businesses-need-solid-website/?$ /articles [R=301,L]
 
-# --- Deleted county + specialty landing pages → homepage ---
-RewriteRule ^web-design-(bergen|essex|hudson|morris|passaic|sussex|warren)-county-nj/?$ / [R=301,L]
-RewriteRule ^web-design-(rockland|westchester)-county-ny/?$ / [R=301,L]
-RewriteRule ^(aesthetics|cash-pay-psychiatry|concierge-primary-care|fertility-practice|functional-medicine|holistic-gynecology|lactation-postnatal|menopause-practice|pelvic-floor-physical-therapy)-web-design/?$ / [R=301,L]
+# --- National/off-topic posts → closest relevant page (content kept in repo) ---
+RewriteRule ^blog/google-business-profile-not-getting-clicks/?$ /blog/google-business-profile-virtual-practice [R=301,L]
+RewriteRule ^blog/google-business-profile-mistakes-wellness-practices/?$ /blog/google-business-profile-virtual-practice [R=301,L]
+RewriteRule ^blog/ai-search-visibility-service-business/?$ /blog/how-womens-wellness-practices-get-found-on-google [R=301,L]
+RewriteRule ^blog/about-page-service-business/?$ /about [R=301,L]
+
+# --- County + specialty landing pages → matching area/service pages ---
+RewriteRule ^web-design-bergen-county-nj/?$ /bergen-county-nj-websites [R=301,L]
+RewriteRule ^web-design-(essex|hudson|morris|passaic|sussex|warren)-county-nj/?$ /north-jersey-websites [R=301,L]
+RewriteRule ^web-design-(rockland|westchester)-county-ny/?$ /north-jersey-websites [R=301,L]
+RewriteRule ^(holistic-gynecology|fertility-practice|menopause-practice|pelvic-floor-physical-therapy|lactation-postnatal)-web-design/?$ /websites-for-womens-health-practices [R=301,L]
+RewriteRule ^functional-medicine-web-design/?$ /functional-medicine-website-design [R=301,L]
+# Remaining specialty pages kept at homepage
+RewriteRule ^(aesthetics|cash-pay-psychiatry|concierge-primary-care)-web-design/?$ / [R=301,L]
 
 # --- Force HTTPS ---
 RewriteCond %{HTTPS} off

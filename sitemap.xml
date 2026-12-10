@@ -33,24 +33,11 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://simplerabbit.studio/apply</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://simplerabbit.studio/contact</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://simplerabbit.studio/privacy-policy</loc>
-    <lastmod>2026-03-08</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
 
   <!-- Service, specialty & location pages -->
   <url>
@@ -90,7 +77,6 @@
     <priority>0.9</priority>
   </url>
 
-
   <!-- Case studies -->
   <url>
     <loc>https://simplerabbit.studio/blog/case-study-goodwin-finishes</loc>
@@ -122,7 +108,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
 
   <!-- Blog articles -->
   <url>
@@ -252,32 +237,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://simplerabbit.studio/blog/about-page-service-business</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://simplerabbit.studio/blog/ai-search-visibility-service-business</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://simplerabbit.studio/blog/check-your-website-before-adding-a-practitioner</loc>
     <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://simplerabbit.studio/blog/google-business-profile-not-getting-clicks</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://simplerabbit.studio/blog/google-business-profile-mistakes-wellness-practices</loc>
-    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
