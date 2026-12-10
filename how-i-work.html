@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3NSS9Z26P"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W3NSS9Z26P');</script>
+  <title>How I Work | Simple Rabbit</title>
+  <meta name="description" content="How Simple Rabbit works, and what makes it different: custom websites, never templated, one person start to finish, built to be found on Google, and cared for long after launch. A specialty in private-pay functional medicine and women's health practices.">
+  <link rel="canonical" href="https://simplerabbit.studio/how-i-work">
+  <meta property="og:title" content="How I Work | Simple Rabbit">
+  <meta property="og:description" content="Custom, never templated. One person start to finish. Built to be found. Cared for long after launch. Here is how the work goes, and what makes it different.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://simplerabbit.studio/how-i-work">
+  <meta property="og:image" content="https://simplerabbit.studio/hero-Leann.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <style>
+    @font-face {
+      font-family: 'Instrument Serif';
+      src: url('fonts/InstrumentSerif-Regular copy.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Instrument Serif';
+      src: url('fonts/InstrumentSerif-Italic copy.ttf') format('truetype');
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #474D73;
+      --bg-dk:    #2D3154;
+      --bg-mid:   #3B4168;
+      --bg-lt:    #535980;
+      --white:    #FDFAF7;
+      --warm:     #F5F0EB;
+      --black:    #0A0905;
+      --mid-lt:   #7A756E;
+      --accent:   #AA737D;
+      --mid-vt:   #B0B5D0;
+      --rule-dk:  rgba(0,0,0,0.10);
+      --rule-vt:  rgba(255,255,255,0.10);
+      --rule-lt:  rgba(255,255,255,0.12);
+      --font-d:   'Instrument Serif', Georgia, serif;
+      --font-b:   'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif;
+    }
+
+    html { overflow-x: hidden; scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-b);
+      color: var(--black);
+      background: #f9f9f9;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; }
+
+    /* ── REVEAL ── */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── NAV ── */
+    .nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--rule-dk);
+    }
+    .nav-inner {
+      padding: 0 64px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 80px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 36px; }
+    .nav-links a {
+      font-size: 14px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--mid-lt); transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--black); }
+    .nav-cta { background: #474D73 !important; color: var(--white) !important; padding: 10px 24px; font-size: 14px; font-weight: 400; letter-spacing: 1.5px; text-transform: uppercase; transition: background 0.2s !important; }
+    .nav-cta:hover { background: #2D3154 !important; }
+    .hamburger {
+      display: none; flex-direction: column; justify-content: center;
+      gap: 5px; background: none; border: none; cursor: pointer; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--black); transition: transform 0.3s, opacity 0.3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+        .mobile-nav {
+      display: none; position: fixed; top: 80px; left: 0; right: 0; bottom: 0;
+      background: var(--white,#FDFAF7); z-index: 200;
+      flex-direction: column; overflow-y: auto;
+      border-top: 1px solid rgba(0,0,0,0.10);
+    }
+    .mobile-nav.open { display: flex !important; }
+    .mobile-nav a {
+      font-size: 15px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--black,#0A0905); padding: 22px 24px;
+      border-bottom: 1px solid rgba(0,0,0,0.10); font-family: inherit; text-decoration: none;
+    }
+    .mobile-nav a.mobile-nav-cta {
+      background: #474D73; color: #FDFAF7 !important;
+      text-align: center; font-weight: 400; border-bottom: none !important;
+      margin: 16px 24px; display: block; letter-spacing: 1.5px; text-transform: uppercase; font-size: 15px;
+    }
+
+    /* ── LABELS ── */
+    .sec-num {
+      font-family: var(--font-b); font-size: 13px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase; color: var(--mid-lt);
+    }
+    .sec-num-vt { color: var(--mid-vt); }
+
+    /* ── BUTTONS ── */
+    .btn-dk {
+      display: inline-block; background: #474D73; color: var(--white);
+      padding: 16px 48px; font-size: 15px; font-weight: 400;
+      letter-spacing: 1.2px; text-transform: uppercase;
+      font-family: var(--font-b); border: none; cursor: pointer; transition: background 0.25s;
+    }
+    .btn-dk:hover { background: #2D3154; }
+
+    /* ── LETTER BODY ── */
+    .letter-body p {
+      font-size: 18px; line-height: 1.85; color: var(--black);
+      margin-bottom: 28px; font-weight: 400;
+    }
+    .letter-body p:last-child { margin-bottom: 0; }
+
+    /* ── WORK-WITH-ME numbered rows ── */
+    .work-item { display: grid; grid-template-columns: 180px 1fr; gap: 48px; align-items: center; padding: 48px 0; border-top: 1px solid var(--rule-dk); }
+    .work-item:last-of-type { border-bottom: 1px solid var(--rule-dk); }
+    .work-num { font-family: var(--font-d); font-size: clamp(80px,9vw,150px); line-height: 0.8; letter-spacing: -4px; color: transparent; -webkit-text-stroke: 1.5px rgba(45,49,84,0.30); transition: -webkit-text-stroke-color 0.3s ease; }
+    .work-item:hover .work-num { -webkit-text-stroke-color: rgba(45,49,84,0.8); }
+    .work-title { font-family: var(--font-d); font-size: clamp(28px,3.2vw,44px); font-weight: 400; line-height: 1.04; letter-spacing: -1.2px; color: var(--black); margin-bottom: 14px; }
+    .work-desc { font-size: 18px; line-height: 1.6; color: var(--mid-lt); max-width: 600px; }
+
+    /* ── PROCESS STEPS (violet) ── */
+    .step { display: grid; grid-template-columns: 64px 1fr; gap: 28px; padding: 40px 0; border-top: 1px solid var(--rule-vt); }
+    .step:last-child { border-bottom: 1px solid var(--rule-vt); }
+    .step-num { font-family: var(--font-d); font-size: 40px; line-height: 1; color: var(--mid-vt); font-weight: 300; }
+    .step-title { font-family: var(--font-d); font-size: clamp(24px,2.6vw,34px); font-weight: 300; letter-spacing: -0.5px; color: #fff; margin-bottom: 10px; }
+    .step-desc { font-size: 17px; line-height: 1.7; color: rgba(255,255,255,0.72); max-width: 620px; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .nav-inner { padding: 0 40px !important; }
+      .px-lg { padding-left: 40px !important; padding-right: 40px !important; }
+    }
+    @media (max-width: 900px) {
+      .nav-inner { padding: 0 24px !important; }
+      .px-lg { padding-left: 24px !important; padding-right: 24px !important; }
+      footer > div { padding-left: 24px !important; padding-right: 24px !important; }
+      footer > div > div { flex-direction: column !important; gap: 16px !important; }
+    }
+    @media (max-width: 800px) {
+      .work-item { grid-template-columns: 1fr; gap: 12px; padding: 34px 0; }
+      .work-num { font-size: 76px; }
+    }
+    @media (max-width: 768px) {
+      .hamburger { display: flex !important; }
+      .nav-links { display: none !important; }
+      .nav-inner { padding: 0 20px !important; }
+      section { padding-top: 60px !important; padding-bottom: 60px !important; }
+    }
+    @media (max-width: 600px) {
+      section { padding-top: 48px !important; padding-bottom: 48px !important; }
+      .letter-body p { font-size: 16px !important; }
+      .work-desc, .step-desc { font-size: 16px !important; }
+      .step { grid-template-columns: 48px 1fr; gap: 18px; padding: 30px 0; }
+    }
+  </style>
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://simplerabbit.studio/how-i-work",
+    "name": "How I Work | Simple Rabbit",
+    "description": "How Simple Rabbit works and what makes it different: custom websites, never templated, one person start to finish, built to be found on Google, and cared for long after launch."
+  }
+  </script>
+<style>/*NAVFIX-1024*/@media(max-width:1024px){.nav-links{display:none!important}.hamburger{display:flex!important}}</style>
+</head>
+<body>
+
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" aria-label="Simple Rabbit" style="display:flex;align-items:center;text-decoration:none;"><img src="/logo.png" alt="Simple Rabbit" style="height:60px;width:auto;display:block;"></a>
+    <div class="nav-links">
+      <a href="/portfolio">Portfolio</a>
+      <a href="/about">About</a>
+      <a href="/website-wellness-check">Website Wellness Check</a>
+      <a href="/contact" class="nav-cta" style="white-space:nowrap;">Book a Call</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="/portfolio">Portfolio</a>
+  <a href="/about">About</a>
+  <a href="/website-wellness-check">Website Wellness Check</a>
+  <a href="/contact" class="mobile-nav-cta">Book a Call</a>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     01 — HERO (dark)
+     ════════════════════════════════════════════ -->
+<style>
+  .hiw-hero { position:relative; background:#2D3154; border-bottom:1px solid var(--rule-vt); overflow:hidden; }
+  .hiw-rings { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+  .hiw-rings span { position:absolute; border-radius:50%; border:1px solid rgba(255,255,255,0.11); }
+  .hiw-grid { position:relative; z-index:1; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:center; padding:104px 64px; }
+  .hiw-eyebrow { font-family:var(--font-b); font-size:13px; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; color:var(--mid-vt); display:block; margin-bottom:26px; }
+  .hiw-lead { font-family:var(--font-b); font-size:clamp(15px,1.5vw,17px); font-weight:500; letter-spacing:0.4px; color:rgba(255,255,255,0.62); margin-bottom:12px; }
+  .hiw-h1 { font-family:var(--font-d); font-size:clamp(50px,6.4vw,94px); line-height:0.92; letter-spacing:-2.5px; font-weight:300; color:#fff; margin-bottom:30px; }
+  .hiw-sub { font-size:18px; line-height:1.7; color:rgba(255,255,255,0.72); max-width:480px; margin-bottom:40px; }
+  .hiw-photo { position:relative; aspect-ratio:4/5; overflow:hidden; border-radius:5px; box-shadow:0 30px 60px rgba(0,0,0,0.38); }
+  .hiw-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
+  .hiw-cta-row { display:flex; align-items:center; gap:28px; flex-wrap:wrap; }
+  .hiw-seework { font-family:var(--font-b); font-size:14px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:#fff; border-bottom:1px solid rgba(255,255,255,0.4); padding-bottom:3px; transition:border-color 0.2s; }
+  .hiw-seework:hover { border-bottom-color:#fff; }
+  .hiw-btn-wt { display:inline-block; background:var(--white); color:var(--black); padding:16px 44px; font-size:15px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; font-family:var(--font-b); transition:background 0.25s; }
+  .hiw-btn-wt:hover { background:#efe9e2; }
+  @media (max-width:900px){
+    .hiw-grid { grid-template-columns:1fr; gap:40px; padding:80px 24px; }
+    .hiw-photo { max-width:420px; aspect-ratio:3/3.3; }
+    .hiw-sub { max-width:none; }
+  }
+  @media (max-width:600px){
+    .hiw-grid { padding:60px 24px; }
+    .hiw-h1 { font-size:clamp(44px,14vw,62px); }
+    .hiw-sub { font-size:16px; }
+  }
+</style>
+<section class="hiw-hero">
+  <div class="hiw-rings" aria-hidden="true">
+    <span data-speed="0.22" style="width:720px; height:720px; top:-240px; right:-170px;"></span>
+    <span data-speed="0.38" style="width:460px; height:460px; top:-110px; right:-20px; border-color:rgba(255,255,255,0.07);"></span>
+    <span data-speed="0.14" style="width:560px; height:560px; bottom:-300px; left:-180px; border-color:rgba(255,255,255,0.08);"></span>
+  </div>
+  <div class="hiw-grid">
+    <div>
+      <span class="hiw-eyebrow">How I work</span>
+      <p class="hiw-lead">You work with me, start to finish.</p>
+      <h1 class="hiw-h1">I will not<br>ghost you.</h1>
+      <p class="hiw-sub">Most web projects hand you a template, or pass you between people who never talk. Simple Rabbit works the opposite way. One person, fully custom, and it doesn&rsquo;t end at launch.</p>
+      <div class="hiw-cta-row">
+        <a href="/contact" class="hiw-btn-wt">Book a Call</a>
+        <a href="/portfolio" class="hiw-seework">See my work &rarr;</a>
+      </div>
+    </div>
+    <div class="hiw-photo">
+      <img src="about-photo-1.jpg" alt="Leann Frank presenting to a room">
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     02 — WHAT MAKES ME DIFFERENT (white)
+     ════════════════════════════════════════════ -->
+<section class="px-lg reveal" style="padding:96px 64px; background:#f9f9f9;">
+  <div style="max-width:1100px; margin:0 auto;">
+
+    <div style="max-width:780px; margin-bottom:24px;">
+      <span class="sec-num" style="color:var(--accent);">What makes me different</span>
+      <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.6vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin-top:20px;">
+        The same things, every time.
+      </h2>
+    </div>
+
+    <div class="work-item">
+      <div class="work-num">01</div>
+      <div>
+        <h3 class="work-title">Custom, never templated.</h3>
+        <p class="work-desc">I design in whatever style and brand fits you, modern or classic, bold or understated. Built around your taste and your clients, not mine. See the range in my <a href="/portfolio" style="color:#474D73; border-bottom:1px solid #AA737D;">portfolio</a>.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-num">02</div>
+      <div>
+        <h3 class="work-title">You work with me, not a team.</h3>
+        <p class="work-desc">One person designs it, builds it, and answers your emails. Nothing gets lost in a handoff.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-num">03</div>
+      <div>
+        <h3 class="work-title">I know this world.</h3>
+        <p class="work-desc">Private-pay <a href="/functional-medicine-website-design" style="color:#474D73; border-bottom:1px solid #AA737D;">functional medicine</a> and <a href="/websites-for-womens-health-practices" style="color:#474D73; border-bottom:1px solid #AA737D;">women&rsquo;s health</a> practices, plus other good-fit service businesses. Not learning your industry on your dime.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-num">04</div>
+      <div>
+        <h3 class="work-title">Built to be found.</h3>
+        <p class="work-desc">Local SEO is built in from day one, not sold to you later. The right clients find you when they search.</p>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-num">05</div>
+      <div>
+        <h3 class="work-title">Cared for, not abandoned.</h3>
+        <p class="work-desc">Launch day starts the relationship, it doesn&rsquo;t end it. I keep your site updated, backed up, and running.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     03 — HOW THE WORK GOES (violet)
+     ════════════════════════════════════════════ -->
+<section class="px-lg reveal" style="padding:100px 64px; background:var(--bg-mid); border-top:1px solid var(--rule-vt);">
+  <div style="max-width:900px; margin:0 auto;">
+
+    <div style="max-width:720px; margin-bottom:48px;">
+      <span class="sec-num sec-num-vt">The process</span>
+      <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.6vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:#fff; margin-top:20px;">
+        How the work goes.
+      </h2>
+    </div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div>
+        <h3 class="step-title">We talk.</h3>
+        <p class="step-desc">A short call about your business and what the site needs to do. If we&rsquo;re a fit, I&rsquo;ll tell you. If we&rsquo;re not, I&rsquo;ll tell you that too.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div>
+        <h3 class="step-title">I design and build.</h3>
+        <p class="step-desc">A custom site, built around your real business and reviewed with you as it comes together. No surprises at the end.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div>
+        <h3 class="step-title">We launch.</h3>
+        <p class="step-desc">SEO set up, forms tested, every page checked before it goes live.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div>
+        <h3 class="step-title">I keep it running.</h3>
+        <p class="step-desc">Updates, security, backups, and small changes along the way. The care plan starts the day you launch.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     04 — CLOSING CTA (warm)
+     ════════════════════════════════════════════ -->
+<section class="px-lg reveal" style="padding:110px 64px; background:#f9f9f9; text-align:center; border-top:1px solid var(--rule-dk);">
+  <div style="max-width:720px; margin:0 auto;">
+    <h2 style="font-family:var(--font-d); font-size:clamp(32px,4vw,52px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin-bottom:24px;">
+      Curious what yours could look like?
+    </h2>
+    <p style="font-size:19px; line-height:1.6; color:var(--mid-lt); margin-bottom:40px;">
+      Let&rsquo;s talk about what your site could be doing for you.
+    </p>
+    <div style="display:flex; align-items:center; justify-content:center; gap:28px; flex-wrap:wrap;">
+      <a href="/contact" class="btn-dk">Book a Call</a>
+      <a href="/portfolio" style="font-family:var(--font-b); font-size:14px; font-weight:500; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid rgba(0,0,0,0.45); padding-bottom:3px;">See my work &rarr;</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer style="background:var(--black); padding:0; display:block;">
+  <div style="padding:28px 64px 24px;">
+
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:28px; margin-bottom:10px;">
+
+      <div style="max-width:400px;">
+        <p style="font-family:var(--font-b),'Helvetica Neue', Helvetica, Arial,system-ui,sans-serif; font-size:14px; line-height:1.6; color:rgba(255,255,255,0.55); margin:0;">Based in Bergen County, NJ. Working with businesses remotely across the US.</p>
+        </div>
+
+      <div style="display:flex; gap:24px; align-items:center; padding-top:8px;">
+        <a href="https://www.facebook.com/simplerabbitnj/" target="_blank" rel="noopener" aria-label="Facebook" style="color:rgba(255,255,255,0.6); transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://instagram.com/leannmfrank" target="_blank" rel="noopener" aria-label="Instagram" style="color:rgba(255,255,255,0.6); transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/leannfrank" target="_blank" rel="noopener" aria-label="LinkedIn" style="color:rgba(255,255,255,0.6); transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://x.com/leannfrank" target="_blank" rel="noopener" aria-label="X (Twitter)" style="color:rgba(255,255,255,0.6); transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div style="border-top:1px solid rgba(255,255,255,0.15); padding-top:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+      <span style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b);">&#169; 2026 Simple Rabbit LLC &nbsp;&middot;&nbsp; Bergen County, NJ</span>
+      <div style="display:flex; gap:28px; flex-wrap:wrap;">
+        <a href="/privacy-policy" style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Privacy Policy</a>
+        <a href="/client-hub" style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Client Hub</a>
+        <a href="/contact" style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Contact</a>
+        <a href="/case-studies" style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Case Studies</a>
+        <a href="/articles" style="font-size:13px; color:rgba(255,255,255,0.45); font-family:var(--font-b); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.45)'">Articles</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- SCROLL TO TOP -->
+<style>
+  #sr-top { position:fixed; bottom:32px; right:32px; width:44px; height:44px; background:var(--black); color:#fff; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; z-index:998; opacity:0; pointer-events:none; transition:opacity .25s, background .2s; }
+  #sr-top:hover { background:var(--bg); }
+  @media(max-width:768px){ #sr-top { bottom:20px; right:20px; } }
+</style>
+<button id="sr-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+</button>
+
+<script>
+  var _hbtn=document.getElementById('hamburger'),_mnav=document.getElementById('mobile-nav');
+if(_hbtn&&_mnav){
+  _hbtn.addEventListener('click',function(){
+    _hbtn.classList.toggle('open');
+    var _navEl=document.querySelector('.nav');
+    _mnav.style.top=(_navEl?_navEl.getBoundingClientRect().bottom:80)+'px';
+    _mnav.classList.toggle('open');
+  });
+  _mnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      _hbtn.classList.remove('open');
+      _mnav.classList.remove('open');
+    });
+  });
+}
+</script>
+
+<!-- REVEAL -->
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visible');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target);} });
+  },{threshold:0.12});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+
+<!-- HERO RINGS PARALLAX -->
+<script>
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var rings = document.querySelectorAll('.hiw-rings span');
+  if(!rings.length) return;
+  var ticking = false;
+  function update(){
+    var y = window.scrollY || window.pageYOffset || 0;
+    for (var i=0; i<rings.length; i++){
+      var s = parseFloat(rings[i].getAttribute('data-speed')) || 0.2;
+      rings[i].style.transform = 'translate3d(0,' + (y * s) + 'px,0)';
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(update); ticking = true; }
+  }, {passive:true});
+  update();
+})();
+</script>
+
+<!-- SR-SCROLLNAV -->
+<style>
+  .nav{position:fixed!important;top:0;left:0;right:0;transform:translateY(-100%);transition:transform .35s ease, background .3s ease, box-shadow .3s ease;will-change:transform;}
+  .nav.sr-nav-show{transform:translateY(0);background:rgba(253,250,247,0.82)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 24px rgba(0,0,0,0.07);border-bottom:1px solid rgba(0,0,0,0.06)!important;}
+</style>
+<script>
+(function(){
+  var nav=document.querySelector('.nav');
+  if(!nav)return;
+  function upd(){nav.classList.toggle('sr-nav-show',window.scrollY>100);}
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('resize',upd,{passive:true});
+  upd();
+})();
+</script>
+<!-- SITE PARALLAX RINGS -->
+<style>
+  body{position:relative;}
+  .site-rings{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:hidden;}
+  .site-rings span{position:absolute;display:block;border:1px solid rgba(71,77,115,0.13);border-radius:50%;}
+</style>
+<div class="site-rings" aria-hidden="true">
+  <span data-speed="0.12" style="top:6%;left:-170px;width:340px;height:340px;"></span>
+  <span data-speed="0.18" style="top:33%;right:-210px;width:440px;height:440px;"></span>
+  <span data-speed="0.10" style="top:57%;left:-130px;width:300px;height:300px;"></span>
+  <span data-speed="0.16" style="top:82%;right:-150px;width:380px;height:380px;"></span>
+</div>
+<script>
+(function(){
+  var layer=document.querySelector('.site-rings');if(!layer)return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var rings=layer.querySelectorAll('span');if(!rings.length)return;
+  var ticking=false;
+  function update(){var y=window.scrollY||window.pageYOffset||0;for(var i=0;i<rings.length;i++){var s=parseFloat(rings[i].getAttribute('data-speed'))||0.14;rings[i].style.transform='translate3d(0,'+(y*s*-1)+'px,0)';}ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){window.requestAnimationFrame(update);ticking=true;}},{passive:true});
+  update();
+})();
+</script>
+<!-- COOL MOBILE MENU (thin-line motif) -->
+<style>
+  .mobile-nav{ background:#f9f9f9 !important; }
+  .mnav-deco{ position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+  .mnav-deco svg{ position:absolute; display:block; }
+  .mnav-deco .r-br{ right:-150px; bottom:-130px; width:460px; height:460px; }
+  .mnav-deco .r-tl{ left:-120px; top:24px; width:300px; height:300px; }
+  .mnav-deco circle{ fill:none; stroke-width:1; stroke-dasharray:var(--c); stroke-dashoffset:var(--c); }
+  .mnav-deco .r-br circle{ stroke:var(--bg,#474D73); stroke-opacity:.28; }
+  .mnav-deco .r-tl circle{ stroke:var(--accent,#AA737D); stroke-opacity:.32; }
+  .mobile-nav.open .mnav-deco circle{ animation:mnav-draw 1s ease forwards; }
+  .mobile-nav.open .mnav-deco circle:nth-child(2){ animation-delay:.12s; }
+  .mobile-nav.open .mnav-deco circle:nth-child(3){ animation-delay:.24s; }
+  @keyframes mnav-draw{ to{ stroke-dashoffset:0; } }
+  .mobile-nav.open .mnav-deco .r-br{ animation:mnav-spin 70s linear infinite; }
+  .mobile-nav.open .mnav-deco .r-tl{ animation:mnav-spin 55s linear infinite reverse; }
+  @keyframes mnav-spin{ to{ transform:rotate(360deg); } }
+
+  .mobile-nav a{ position:relative; z-index:1; }
+  .mobile-nav.open a{ animation:mnav-link .5s cubic-bezier(.2,.7,.2,1) both; }
+  .mobile-nav.open a:nth-of-type(1){ animation-delay:.10s; }
+  .mobile-nav.open a:nth-of-type(2){ animation-delay:.17s; }
+  .mobile-nav.open a:nth-of-type(3){ animation-delay:.24s; }
+  .mobile-nav.open a:nth-of-type(4){ animation-delay:.31s; }
+  .mobile-nav.open a:nth-of-type(5){ animation-delay:.38s; }
+  .mobile-nav.open a:nth-of-type(6){ animation-delay:.45s; }
+  @keyframes mnav-link{ from{ opacity:0; transform:translateX(-20px); } to{ opacity:1; transform:translateX(0); } }
+
+  .mobile-nav a:not(.mobile-nav-cta)::before{ content:""; position:absolute; left:0; top:50%; height:1px; width:0; background:var(--accent,#AA737D); transform:translateY(-50%); }
+  .mobile-nav.open a:not(.mobile-nav-cta)::before{ width:18px; transition:width .5s ease .45s; }
+
+  @media (prefers-reduced-motion: reduce){
+    .mobile-nav.open .mnav-deco circle,.mobile-nav.open .mnav-deco .r-br,.mobile-nav.open .mnav-deco .r-tl,.mobile-nav.open a{ animation:none !important; }
+    .mnav-deco circle{ stroke-dashoffset:0; }
+    .mobile-nav.open a:not(.mobile-nav-cta)::before{ transition:none; }
+  }
+</style>
+<script>
+(function(){
+  var nav=document.querySelector('.mobile-nav'); if(!nav||nav.querySelector('.mnav-deco')) return;
+  var ns='http://www.w3.org/2000/svg';
+  function cluster(cls,rs){
+    var svg=document.createElementNS(ns,'svg'); svg.setAttribute('class',cls); svg.setAttribute('viewBox','0 0 200 200');
+    rs.forEach(function(r){ var c=document.createElementNS(ns,'circle'); c.setAttribute('cx',100); c.setAttribute('cy',100); c.setAttribute('r',r); c.style.setProperty('--c',(2*Math.PI*r).toFixed(1)); svg.appendChild(c); });
+    return svg;
+  }
+  var deco=document.createElement('div'); deco.className='mnav-deco';
+  deco.appendChild(cluster('r-br',[96,70,44]));
+  deco.appendChild(cluster('r-tl',[92,62]));
+  nav.appendChild(deco);
+})();
+</script>
+
+</body>
+</html>

@@ -60,7 +60,7 @@
     body {
       font-family: var(--font-b);
       color: var(--black);
-      background: var(--white);
+      background: #f9f9f9;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
@@ -123,7 +123,7 @@
 
     /* ── LABELS ── */
     .label {
-      font-family: var(--font-b); font-size: 13px; font-weight: 500;
+      font-family: var(--font-b); font-size: 13px; font-weight: 700;
       letter-spacing: 2.5px; text-transform: uppercase;
       color: var(--mid-lt); display: block; margin-bottom: 20px;
     }
@@ -132,7 +132,7 @@
 
     /* ── SECTION NUMBERS ── */
     .sec-num {
-      font-family: var(--font-b); font-size: 13px; font-weight: 500;
+      font-family: var(--font-b); font-size: 13px; font-weight: 700;
       letter-spacing: 2px; text-transform: uppercase; color: var(--mid-lt);
     }
     .sec-num-vt { color: var(--mid-vt); }
@@ -174,7 +174,7 @@
     .work-item:hover .work-num { -webkit-text-stroke-color: rgba(45,49,84,0.8); }
     .work-eyebrow { font-family: var(--font-b); font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 12px; }
     .work-title { font-family: var(--font-d); font-size: clamp(30px,3.4vw,48px); font-weight: 400; line-height: 1.02; letter-spacing: -1.5px; color: var(--black); margin-bottom: 14px; }
-    .work-desc { font-size: 18px; line-height: 1.6; color: var(--mid-lt); max-width: 560px; }
+    .work-desc { font-size: 18px; line-height: 1.6; color: var(--black); max-width: 560px; }
     .work-cta { font-family: var(--font-b); font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); white-space: nowrap; display: inline-flex; align-items: center; gap: 10px; transition: gap 0.25s ease; }
     .work-cta:hover { gap: 18px; }
     @media (max-width: 800px) {
@@ -236,7 +236,7 @@
     .acrr-row-letter { font-family: var(--font-d); font-size: clamp(60px,6vw,104px); line-height: 0.9; letter-spacing: -2px; color: transparent; -webkit-text-stroke: 1.5px rgba(45,49,84,0.30); transition: -webkit-text-stroke-color 0.3s ease; }
     .acrr-row:hover .acrr-row-letter { -webkit-text-stroke-color: rgba(45,49,84,0.8); }
     .acrr-row-stage { font-family: var(--font-d); font-size: clamp(26px,2.4vw,38px); font-weight: 400; letter-spacing: -1px; color: var(--black); line-height: 1.05; margin-bottom: 8px; }
-    .acrr-row-desc { font-size: 18px; line-height: 1.65; color: var(--mid-lt); max-width: 640px; }
+    .acrr-row-desc { font-size: 18px; line-height: 1.65; color: var(--black); max-width: 640px; }
     @media (max-width: 600px) {
       .acrr-row { grid-template-columns: 56px 1fr; gap: 22px; padding: 26px 0; align-items: start; }
       .acrr-row:hover { padding-left: 0; }
@@ -251,9 +251,8 @@
     @media (max-width: 900px) {
       .nav-inner { padding: 0 24px !important; }
       .px-lg { padding-left: 24px !important; padding-right: 24px !important; }
-      .hero-inner { grid-template-columns: 1fr !important; min-height: auto !important; padding-top: 12px !important; padding-bottom: 8px !important; }
-      .hero-inner > div:last-child { height: auto; min-height: 0 !important; order: -1; padding: 6px 20px !important; }
-      .hero-inner > div:nth-child(2) { padding: 16px 24px 44px !important; }
+      .hero-inner { min-height: auto !important; }
+      .hero-text { padding: 88px 24px 52px !important; }
       /* Hero eyebrow: reposition to left edge, hide line, add space above H1 */
       .hero-eyebrow { left: 24px !important; margin-bottom: 32px !important; }
       .hero-eyebrow-line { display: none !important; }
@@ -375,8 +374,7 @@
     <div class="nav-links">
       <a href="/portfolio">Portfolio</a>
       <a href="/about">About</a>
-      <a href="/website-wellness-check">Website Wellness Check</a>
-      <a href="/apply" class="nav-cta" style="white-space:nowrap;">Book a Call</a>
+      <a href="/contact" class="nav-cta" style="white-space:nowrap;">Book a Call</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
@@ -384,12 +382,10 @@
 <div class="mobile-nav" id="mobile-nav">
   <a href="/portfolio">Portfolio</a>
   <a href="/about">About</a>
-  <a href="/website-wellness-check">Website Wellness Check</a>
-  <a href="/apply" class="mobile-nav-cta">Book a Call</a>
+  <a href="/contact" class="mobile-nav-cta">Book a Call</a>
 </div>
 
 
-<style>@media(min-width:901px){ .hero-text{ padding-top:80px !important; } }</style>
 
 <style>
   .hero-rings { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
@@ -399,33 +395,82 @@
 <!-- ════════════════════════════════════════════
      01 — HERO (light)
      ════════════════════════════════════════════ -->
-<section class="hero-inner" style="display:grid; grid-template-columns:1fr 1fr; min-height:72vh; position:relative; background:var(--white); overflow:hidden;">
+<section class="hero-inner" style="position:relative; background:#f9f9f9; overflow:hidden; min-height:92vh; display:flex; align-items:center;">
   <div class="hero-grain"></div>
   <div class="hero-rings" aria-hidden="true">
-    <span data-speed="0.20" style="width:700px; height:700px; top:-250px; left:-200px;"></span>
-    <span data-speed="0.36" style="width:440px; height:440px; top:-110px; left:-50px; border-color:rgba(71,77,115,0.11);"></span>
-    <span data-speed="0.13" style="width:560px; height:560px; bottom:-320px; left:34%; border-color:rgba(71,77,115,0.13);"></span>
+    <span data-speed="0.20" style="width:760px; height:760px; top:-280px; right:-220px;"></span>
+    <span data-speed="0.36" style="width:480px; height:480px; top:-140px; right:-40px; border-color:rgba(71,77,115,0.11);"></span>
+    <span data-speed="0.13" style="width:600px; height:600px; bottom:-340px; left:-200px; border-color:rgba(71,77,115,0.13);"></span>
   </div>
 
-  <div class="hero-text" style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; padding:0 64px 80px 64px;">
+  <div class="hero-text" style="position:relative; z-index:1; width:100%; max-width:1280px; margin:0 auto; padding:64px;">
 
-    <h1 class="hero-h1" style="font-family:var(--font-d); font-size:clamp(40px,5vw,74px); line-height:1.05; letter-spacing:-2px; color:var(--black); font-weight:300; margin-bottom:28px;">
-      Websites and brands for private-pay practices and service businesses.
+    <div class="hero-eyebrow" style="display:flex; align-items:center; gap:18px; margin-bottom:40px;">
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">Simple Rabbit &middot; Design Studio</span>
+      <span class="hero-eyebrow-line" style="flex:1; max-width:200px; height:1px; background:rgba(0,0,0,0.20);"></span>
+    </div>
+
+    <h1 class="hero-h1" style="font-family:var(--font-d); font-size:clamp(44px,6.8vw,104px); line-height:0.95; letter-spacing:-3px; color:var(--black); font-weight:300; margin-bottom:44px;">
+      <span style="color:var(--bg);">Websites and digital marketing</span> for wellness brands and professional service businesses.
     </h1>
 
-    <p style="font-size: 19px; line-height:1.85; color:var(--mid-lt); margin-bottom:20px; max-width:540px; font-weight:400;">
-      Simple Rabbit builds clean, modern websites and brands for service businesses, with a specialty in functional medicine and women&rsquo;s health.
-    </p>
-
-    <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:10px;">
-      <a href="/apply" class="btn-dk">Book a Call</a>
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:40px; flex-wrap:wrap;">
+      <p style="font-size:19px; line-height:1.75; color:var(--black); max-width:520px; font-weight:400;">
+        Simple Rabbit designs clean, modern websites and brands, plus the SEO to get them found, with a specialty in functional medicine and women&rsquo;s health.
+      </p>
+      <a href="/contact" class="btn-dk" style="flex-shrink:0;">Book a Call</a>
     </div>
   </div>
+</section>
 
-  <div style="position:relative; z-index:1; overflow:hidden; min-height:380px; display:flex; align-items:center; justify-content:center; padding:32px 48px;">
-    <img src="deramo-hero.webp" alt="Deramo Orthopaedics website, designed and built by Simple Rabbit" style="max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; display:block;">
+<!-- AS FEATURED IN (full-width strip, under hero) -->
+<section class="reveal px-lg" style="padding:24px 64px; background:#f9f9f9; border-top:1px solid rgba(0,0,0,0.16); border-bottom:1px solid rgba(0,0,0,0.16);">
+  <div style="display:flex; align-items:center; justify-content:center; gap:24px 44px; flex-wrap:wrap; max-width:1180px; margin:0 auto;">
+    <span style="font-family:var(--font-b); font-size:13px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--black); white-space:nowrap;">As featured in</span>
+    <a href="https://bergenmama.com/article/spotlight-bergen-mamas-who-can-help-you-grow-your-business" target="_blank" rel="noopener" aria-label="Bergen Mama" style="display:block; opacity:1; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.55'" onmouseout="this.style.opacity='1'">
+      <img src="social-proof/bergen-mama.png" alt="Bergen Mama" style="height:clamp(56px,7vw,96px); width:auto; filter:grayscale(1);">
+    </a>
+    <a href="https://citylifestyle.com/articles/hopping-toward-success" target="_blank" rel="noopener" aria-label="City Lifestyle" style="display:block; opacity:1; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.55'" onmouseout="this.style.opacity='1'">
+      <img src="social-proof/pascack-valley-city-lifestyle.png" alt="Pascack Valley City Lifestyle" style="height:clamp(56px,7vw,96px); width:auto; filter:grayscale(1);">
+    </a>
+    <div aria-label="Northern Highlands City Lifestyle" style="display:block; opacity:1;">
+      <img src="social-proof/northern-highlands-city-lifestyle.png" alt="Northern Highlands City Lifestyle" style="height:clamp(56px,7vw,96px); width:auto; filter:grayscale(1);">
+    </div>
+    <a href="https://youtu.be/byNjrmPNz8M?si=W_EjthPGU_f1r8Xa" target="_blank" rel="noopener" aria-label="Local Biz Cast" style="display:block; opacity:1; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.55'" onmouseout="this.style.opacity='1'">
+      <img src="social-proof/local-biz-cast.png" alt="Local Biz Cast" style="height:clamp(56px,7vw,96px); width:auto; filter:grayscale(1);">
+    </a>
   </div>
 </section>
+
+<!-- STUDIO OVERVIEW (off-center editorial) -->
+<style>
+  @media (max-width:860px){
+    .hp-about-grid { grid-template-columns:1fr !important; gap:34px !important; }
+    .hp-about-body { padding-top:0 !important; }
+  }
+</style>
+<section class="px-lg reveal" style="background:#f9f9f9; padding:120px 64px; border-bottom:1px solid var(--rule-dk);">
+  <div class="hp-about-grid" style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1.05fr 0.95fr; gap:72px; align-items:start;">
+
+    <div>
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:30px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">The studio</span>
+        <span style="flex:1; max-width:160px; height:1px; background:rgba(0,0,0,0.20);"></span>
+      </div>
+      <h2 style="font-family:var(--font-d); font-size:clamp(32px,3.8vw,60px); line-height:1.02; letter-spacing:-1.8px; font-weight:300; color:var(--black);">
+        One studio for the website, the brand, and the marketing behind it.
+      </h2>
+    </div>
+
+    <div class="hp-about-body" style="padding-top:80px;">
+      <p style="font-size:19px; line-height:1.8; color:var(--black); margin-bottom:26px;">Simple Rabbit is a one-person design studio. I build clean, modern websites and brands for wellness practices and professional service businesses, and I handle the marketing that gets them found.</p>
+      <p style="font-size:19px; line-height:1.8; color:var(--black); margin-bottom:40px;">Every project is custom. No templates, and no disappearing after launch. I design and build every site myself, then stay on to keep it running.</p>
+      <a href="/portfolio" style="font-family:var(--font-b); font-size:14px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--accent); padding-bottom:4px;">See the work &rarr;</a>
+    </div>
+
+  </div>
+</section>
+
 <!-- HERO RINGS PARALLAX -->
 <script>
 (function(){
@@ -451,72 +496,62 @@
 <!-- ════════════════════════════════════════════
      03 — AS FEATURED IN (light)
      ════════════════════════════════════════════ -->
-<section class="reveal px-lg" style="padding:32px 64px; background:var(--warm); border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:1280px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:22px;">
-
-    <span class="sec-num" style="white-space:nowrap; text-align:center;">As featured in</span>
-
-    <div class="featured-in-row" style="display:flex; align-items:center; justify-content:center; gap:64px; flex-wrap:wrap;">
-      <a href="https://bergenmama.com/article/spotlight-bergen-mamas-who-can-help-you-grow-your-business" target="_blank" rel="noopener" aria-label="Bergen Mama" style="display:block; opacity:0.45; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.45'">
-        <img src="social-proof/bergen-mama.png" alt="Bergen Mama" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
-      </a>
-      <a href="https://citylifestyle.com/articles/hopping-toward-success" target="_blank" rel="noopener" aria-label="City Lifestyle" style="display:block; opacity:0.45; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.45'">
-        <img src="social-proof/pascack-valley-city-lifestyle.png" alt="Pascack Valley City Lifestyle" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
-      </a>
-      <div aria-label="Northern Highlands City Lifestyle" style="display:block; opacity:0.45;">
-        <img src="social-proof/northern-highlands-city-lifestyle.png" alt="Northern Highlands City Lifestyle" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
-      </div>
-      <a href="https://youtu.be/byNjrmPNz8M?si=W_EjthPGU_f1r8Xa" target="_blank" rel="noopener" aria-label="Local Biz Cast" style="display:block; opacity:0.45; transition:opacity 0.25s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='0.45'">
-        <img src="social-proof/local-biz-cast.png" alt="Local Biz Cast" style="height:clamp(52px,9vw,88px); width:auto; filter:grayscale(1);">
-      </a>
-    </div>
-
-  </div>
-</section>
 
 
 <!-- ════════════════════════════════════════════
      THE SIMPLE RABBIT SYSTEM (light)
      ════════════════════════════════════════════ -->
 <style>
-  @media (max-width:1024px){ .sr-system-grid{ grid-template-columns:repeat(2,1fr) !important; } }
-  @media (max-width:600px){ .sr-system-grid{ grid-template-columns:1fr !important; } }
+  @media (max-width:900px){
+    .lumina-block, .lumina-flip{ grid-template-columns:1fr !important; gap:36px !important; margin-bottom:80px !important; }
+    .lumina-flip .lumina-img{ order:-1; }
+    .lumina-line{ display:none !important; }
+    .lumina-h{ letter-spacing:-1.5px !important; }
+  }
 </style>
-<section id="acrr" class="reveal px-lg" style="padding:120px 64px; background:var(--warm); border-bottom:1px solid var(--rule-dk);">
+<section id="acrr" class="reveal px-lg" style="padding:120px 64px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
   <div style="max-width:1280px; margin:0 auto;">
 
-    <div style="text-align:center; max-width:720px; margin:0 auto 72px;">
-      <h2 style="font-family:var(--font-d); font-size:clamp(34px,4vw,58px); line-height:1.05; letter-spacing:-2px; font-weight:300; color:var(--black); margin-bottom:0;">
-        Here&rsquo;s what I do for my clients.
-      </h2>
+    <div style="margin:0 0 64px;">
+      <span style="display:inline-block; font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:6px;">What I do</span>
     </div>
 
-    <div class="sr-system-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px;">
-
-      <div style="background:var(--white); border-radius:16px; overflow:hidden; display:flex; flex-direction:column;">
-        <img src="service-website.jpg" alt="A modern website" style="width:100%; aspect-ratio:1/1; object-fit:cover; display:block; border-bottom:1px solid var(--rule-dk);">
-        <div style="padding:32px 32px 36px;">
-          <h3 style="font-family:var(--font-d); font-size:27px; font-weight:400; letter-spacing:-0.5px; color:var(--black); margin-bottom:10px;">The website</h3>
-          <p style="font-size:16px; line-height:1.6; color:var(--mid-lt); margin:0;">A modern WordPress website that matches the quality of the work.</p>
-        </div>
+    <!-- BLOCK 1: Website Design & Branding (image left) -->
+    <div class="lumina-block" style="display:grid; grid-template-columns:0.9fr 1.1fr; gap:72px; align-items:center; margin-bottom:120px;">
+      <div class="lumina-img">
+        <img src="service-website.jpg" alt="Website design and branding" style="width:100%; aspect-ratio:4/5; object-fit:cover; display:block;">
       </div>
-
-      <div style="background:var(--white); border-radius:16px; overflow:hidden; display:flex; flex-direction:column;">
-        <img src="service-brand.jpg" alt="A brand and logo" style="width:100%; aspect-ratio:1/1; object-fit:cover; display:block; border-bottom:1px solid var(--rule-dk);">
-        <div style="padding:32px 32px 36px;">
-          <h3 style="font-family:var(--font-d); font-size:27px; font-weight:400; letter-spacing:-0.5px; color:var(--black); margin-bottom:10px;">The brand</h3>
-          <p style="font-size:16px; line-height:1.6; color:var(--mid-lt); margin:0;">Logo, colors, type, and simple guidelines, so the brand is cohesive throughout all your marketing.</p>
+      <div class="lumina-text">
+        <div style="margin-bottom:28px;">
+          <span style="display:inline-block; font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:6px;">Website design &amp; branding</span>
         </div>
+        <h2 class="lumina-h" style="position:relative; font-family:var(--font-b); font-size:clamp(44px,6vw,96px); font-weight:700; line-height:0.92; letter-spacing:-3px; text-transform:uppercase; color:var(--black); margin:0 0 40px;">
+          <span class="lumina-line" style="position:absolute; right:100%; top:50%; width:72px; height:1px; background:var(--black); margin-right:28px;"></span>
+          Websites<br>&amp; Brands
+        </h2>
+        <p style="font-size:19px; line-height:1.75; color:var(--black); margin:0 0 24px; max-width:560px;">A modern website and a brand that match the quality of your work. I design and build a custom <strong>WordPress site</strong> alongside the <strong>logo, colors, and type</strong> that hold it together, so everything you put out looks like one brand.</p>
+        <p style="font-size:19px; line-height:1.75; color:var(--black); margin:0 0 40px; max-width:560px;">Design and branding go hand in hand, so I handle both as one.</p>
+        <a href="/portfolio" style="font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); border-bottom:1px solid var(--accent); padding-bottom:5px;">See the work &nearr;</a>
       </div>
+    </div>
 
-      <div style="background:var(--white); border-radius:16px; overflow:hidden; display:flex; flex-direction:column;">
-        <img src="service-care.jpg" alt="Website care after launch" style="width:100%; aspect-ratio:1/1; object-fit:cover; display:block; border-bottom:1px solid var(--rule-dk);">
-        <div style="padding:32px 32px 36px;">
-          <h3 style="font-family:var(--font-d); font-size:27px; font-weight:400; letter-spacing:-0.5px; color:var(--black); margin-bottom:10px;">Website care</h3>
-          <p style="font-size:16px; line-height:1.6; color:var(--mid-lt); margin:0;">After launch, I handle hosting, updates, and changes on the site + graphic design projects as needed.</p>
+    <!-- BLOCK 2: Website Management & SEO (image right) -->
+    <div class="lumina-block lumina-flip" style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:72px; align-items:center;">
+      <div class="lumina-text">
+        <div style="margin-bottom:28px;">
+          <span style="display:inline-block; font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--black); padding-bottom:6px;">Website management &amp; SEO</span>
         </div>
+        <h2 class="lumina-h" style="position:relative; font-family:var(--font-b); font-size:clamp(44px,6vw,96px); font-weight:700; line-height:0.92; letter-spacing:-3px; text-transform:uppercase; color:var(--black); margin:0 0 40px;">
+          <span class="lumina-line" style="position:absolute; left:100%; top:50%; width:72px; height:1px; background:var(--black); margin-left:28px;"></span>
+          Care<br>&amp; Growth
+        </h2>
+        <p style="font-size:19px; line-height:1.75; color:var(--black); margin:0 0 24px; max-width:560px;">After launch, I stay on. I handle <strong>hosting, updates, and changes</strong> on the site, plus graphic design projects as they come up, so it never falls out of date.</p>
+        <p style="font-size:19px; line-height:1.75; color:var(--black); margin:0 0 40px; max-width:560px;">And I keep working to get you found, with <strong>SEO</strong> that brings the right people to your site.</p>
+        <a href="/contact" style="font-family:var(--font-b); font-size:14px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); border-bottom:1px solid var(--accent); padding-bottom:5px;">Book a call &nearr;</a>
       </div>
-
+      <div class="lumina-img">
+        <img src="service-care.jpg" alt="Website management and SEO" style="width:100%; aspect-ratio:4/5; object-fit:cover; display:block;">
+      </div>
     </div>
 
 
@@ -527,45 +562,24 @@
 <!-- ════════════════════════════════════════════
      PACKAGES (light)
      ════════════════════════════════════════════ -->
-<style>@media(max-width:820px){ .wc-cta-grid{ grid-template-columns:1fr !important; } .wc-cta-grid > div:first-child{ min-height:300px !important; } .wc-cta-text{ padding:48px 32px !important; } .wc-startchip{ justify-content:center !important; margin-bottom:-14px !important; } .wc-startchip img{ width:150px !important; margin-right:0 !important; } }</style>
-<section class="reveal px-lg" style="padding:120px 64px; background:var(--white); border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:1080px; margin:0 auto;">
-
-    <div class="wc-startchip" style="display:flex; justify-content:flex-end; margin-bottom:-44px; position:relative; z-index:2; pointer-events:none;">
-      <img src="Start-here.png" alt="Start here" style="width:220px; height:auto; display:block; margin-right:9%;">
-    </div>
-
-    <div class="wc-cta-grid" style="display:grid; grid-template-columns:1fr 1fr; align-items:stretch; background:var(--warm); border-radius:20px; overflow:hidden;">
-
-      <div style="position:relative; min-height:440px;">
-        <img src="website-wellness.jpg" alt="The Website Wellness Check by Simple Rabbit" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block;">
-      </div>
-
-      <div class="wc-cta-text" style="padding:64px 56px; display:flex; flex-direction:column; justify-content:center;">
-        <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.4vw,48px); line-height:1.06; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin-bottom:20px;">Not ready for a full build?</h2>
-        <p style="font-size:17px; line-height:1.7; color:var(--mid-lt); margin-bottom:32px; max-width:440px;">Start with the Website Wellness Check. I review your current site, show you exactly what&rsquo;s holding it back, and give you a clear plan to fix it.</p>
-        <a href="/website-wellness-check" class="btn-dk" style="align-self:flex-start;">Get your Wellness Check</a>
-      </div>
-
-    </div>
-
-  </div>
-</section>
+<!-- (Website Wellness Check CTA removed from homepage; page kept at /website-wellness-check) -->
 
 
 <!-- ════════════════════════════════════════════
      TESTIMONIALS (band, 2-up)
      ════════════════════════════════════════════ -->
 <style>
-  .hp-hl-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; max-width:1160px; margin:0 auto; }
+  .hp-hl-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; max-width:1160px; margin:-22px auto 0; }
+  .hp-hl-title { padding:0 24px; }
+  .hp-hl-wrap { padding:0 64px; }
   .hp-hl-card { background:var(--white); border-radius:4px; padding:36px 32px; box-shadow:0 2px 26px rgba(0,0,0,0.07); display:flex; flex-direction:column; }
   .hp-hl-stars { color:var(--accent); letter-spacing:4px; font-size:15px; margin-bottom:18px; }
   .hp-hl-quote { font-family:var(--font-d); font-size:clamp(24px,2vw,31px); line-height:1.22; letter-spacing:-0.6px; font-weight:400; color:var(--black); margin:0 0 22px; }
-  .hp-hl-name { font-family:var(--font-b); font-size:12px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase; color:var(--mid-lt); margin-top:auto; }
+  .hp-hl-name { font-family:var(--font-b); font-size:12px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase; color:var(--black); margin-top:auto; }
   @media (max-width:900px){ .hp-hl-grid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:600px){ .hp-hl-grid{ grid-template-columns:1fr; gap:16px; } .hp-hl-card{ padding:28px 26px; } .hp-hl-quote{ font-size:24px; } }
+  @media (max-width:600px){ .hp-hl-grid{ grid-template-columns:1fr; gap:16px; margin-top:-10px; } .hp-hl-card{ padding:28px 26px; } .hp-hl-quote{ font-size:24px; } .hp-hl-title{ letter-spacing:-1px; } .hp-hl-wrap{ padding:0 24px; } }
 </style>
-<section class="reveal" style="background:#a6b7c2; padding:96px 64px; border-bottom:1px solid var(--rule-vt); position:relative; overflow:hidden;">
+<section class="reveal" style="background:#a6b7c2; padding:80px 0 96px; border-bottom:1px solid var(--rule-vt); position:relative; overflow:hidden;">
   <!-- Circle right, partially off-screen -->
   <svg style="position:absolute;top:50%;right:-160px;transform:translateY(-50%);width:400px;height:400px;pointer-events:none;" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
     <circle cx="200" cy="200" r="195" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
@@ -574,10 +588,8 @@
   <svg style="position:absolute;top:-80px;left:-80px;width:260px;height:260px;pointer-events:none;" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
     <circle cx="130" cy="130" r="125" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
   </svg>
-  <div style="max-width:1160px; margin:0 auto; position:relative; z-index:1;">
-    <div style="text-align:center; margin-bottom:52px;">
-      <h2 style="font-family:var(--font-d); font-size:clamp(30px,3.5vw,48px); line-height:1.05; letter-spacing:-1.5px; font-weight:300; color:var(--black); margin:0;">What clients are saying</h2>
-    </div>
+  <h2 class="hp-hl-title" style="position:relative; z-index:0; font-family:var(--font-d); font-size:clamp(50px,10vw,170px); line-height:0.95; letter-spacing:-3px; font-weight:300; color:var(--white); text-align:center; margin:0;">What clients are saying</h2>
+  <div class="hp-hl-wrap" style="position:relative; z-index:1;">
 
     <div class="hp-hl-grid">
 
@@ -625,16 +637,50 @@
   </div>
 </section>
 
+<!-- APPROACH (off-center editorial, mirrored) -->
+<style>
+  .hp-appr-grid { display:grid; grid-template-columns:0.95fr 1.05fr; gap:72px; align-items:start; max-width:1280px; margin:0 auto; }
+  @media (max-width:860px){
+    .hp-appr-grid { grid-template-columns:1fr !important; gap:34px !important; }
+    .hp-appr-grid .hp-about-body { padding-top:0 !important; }
+    .hp-appr-head { order:-1; }
+  }
+</style>
+<section class="px-lg reveal" style="background:#f9f9f9; padding:120px 64px; border-bottom:1px solid var(--rule-dk);">
+  <div class="hp-appr-grid">
+
+    <div class="hp-about-body" style="padding-top:80px;">
+      <p style="font-size:19px; line-height:1.8; color:var(--black); margin-bottom:26px;">A site can look beautiful and still sit there doing nothing. I treat design and conversion as equally important, so every page is built to move someone to book, buy, or inquire.</p>
+      <p style="font-size:19px; line-height:1.8; color:var(--black); margin-bottom:40px;">Everything is custom and built on WordPress, so it is fast, easy to update, and yours to grow into.</p>
+      <a href="/contact" style="font-family:var(--font-b); font-size:14px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--accent); padding-bottom:4px;">Book a call &rarr;</a>
+    </div>
+
+    <div class="hp-appr-head">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:30px;">
+        <span style="font-family:var(--font-b); font-size:13px; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; color:var(--bg); white-space:nowrap;">The approach</span>
+        <span style="flex:1; max-width:160px; height:1px; background:rgba(0,0,0,0.20);"></span>
+      </div>
+      <h2 style="font-family:var(--font-d); font-size:clamp(32px,3.8vw,60px); line-height:1.02; letter-spacing:-1.8px; font-weight:300; color:var(--black);">
+        Design and conversion get equal weight.
+      </h2>
+    </div>
+
+  </div>
+</section>
+
 
 <!-- ════════════════════════════════════════════
      08 — CASE STUDIES (light)
      ════════════════════════════════════════════ -->
-<section class="reveal px-lg" style="padding:112px 64px; background:var(--white); border-bottom:1px solid var(--rule-dk);">
+<section class="reveal px-lg" style="padding:112px 64px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
   <div style="max-width:1280px; margin:0 auto;">
 
-    <h2 style="font-family:var(--font-d); font-size:clamp(34px,4vw,58px); line-height:1.05; letter-spacing:-2px; font-weight:300; margin-bottom:64px; color:var(--black);">
-Check out these Simple Rabbit client projects.
-    </h2>
+    <div style="margin-bottom:56px;">
+      <h2 style="font-family:var(--font-b); font-size:clamp(44px,6.5vw,104px); line-height:0.92; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--black); margin:0 0 14px;">
+        Selected work
+      </h2>
+      <p style="font-family:var(--font-b); font-size:19px; line-height:1.75; color:var(--black); margin:0; max-width:520px;">A look at recent Simple Rabbit client projects.</p>
+    </div>
 
     <div class="grid-cs" style="display:grid; grid-template-columns:repeat(2,1fr); gap:2px; margin-bottom:48px;">
 
@@ -647,7 +693,7 @@ Check out these Simple Rabbit client projects.
           <h3 style="font-family:var(--font-d); font-size:clamp(20px,2vw,28px); line-height:1.2; font-weight:400; letter-spacing:-0.5px; color:var(--black);">
             A website built to match a new wellness center.
           </h3>
-          <p style="font-size:15px; line-height:1.6; color:var(--mid-lt); margin-top:14px;">An established orthopedic practice opening a wellness center, with a site built to look as premium as the care it introduces.</p>
+          <p style="font-size:15px; line-height:1.6; color:var(--black); margin-top:14px;">An established orthopedic practice opening a wellness center, with a site built to look as premium as the care it introduces.</p>
         </div>
         <div class="card-foot">
           <span>Read case study</span><span>&rarr;</span>
@@ -663,7 +709,7 @@ Check out these Simple Rabbit client projects.
           <h3 style="font-family:var(--font-d); font-size:clamp(20px,2vw,28px); line-height:1.2; font-weight:400; letter-spacing:-0.5px; color:var(--black);">
             A brand and website that match Dr. Lisa Milli&rsquo;s practice.
           </h3>
-          <p style="font-size:15px; line-height:1.6; color:var(--mid-lt); margin-top:14px;">Her old site didn&rsquo;t reflect her. I built the brand and website to match, and the first patient inquiry came through within a week.</p>
+          <p style="font-size:15px; line-height:1.6; color:var(--black); margin-top:14px;">Her old site didn&rsquo;t reflect her. I built the brand and website to match, and the first patient inquiry came through within a week.</p>
         </div>
         <div class="card-foot">
           <span>Read case study</span><span>&rarr;</span>
@@ -673,7 +719,7 @@ Check out these Simple Rabbit client projects.
     </div>
 
     <div style="display:flex; align-items:center; gap:32px; flex-wrap:wrap;">
-      <a href="/portfolio" style="font-size:14px; letter-spacing:2px; text-transform:uppercase; color:var(--mid-lt); border-bottom:1px solid var(--accent); padding-bottom:3px; font-family:var(--font-b); transition:color 0.2s;" onmouseover="this.style.color='var(--black)'" onmouseout="this.style.color='var(--mid-lt)'">See all work &rarr;</a>
+      <a href="/portfolio" style="font-size:14px; letter-spacing:2px; text-transform:uppercase; color:var(--black); border-bottom:1px solid var(--accent); padding-bottom:3px; font-family:var(--font-b); transition:color 0.2s;" onmouseover="this.style.color='var(--black)'" onmouseout="this.style.color='var(--mid-lt)'">See all work &rarr;</a>
     </div>
   </div>
 </section>
@@ -682,15 +728,17 @@ Check out these Simple Rabbit client projects.
 <!-- ════════════════════════════════════════════
      CLOSING CTA (image + overlay)
      ════════════════════════════════════════════ -->
-<section class="reveal" style="position:relative; padding:150px 64px; background-image:linear-gradient(rgba(10,9,5,0.60), rgba(10,9,5,0.60)), url('book-call-cta.jpg'); background-size:cover; background-position:center; text-align:center;">
-  <div style="max-width:760px; margin:0 auto; position:relative; z-index:1;">
-    <h2 style="font-family:var(--font-d); font-size:clamp(38px,5vw,66px); line-height:1.04; letter-spacing:-2px; font-weight:300; color:var(--white); margin:0 0 22px;">
-      Ready for a website that brings in clients?
+<section class="reveal" style="position:relative; padding:120px 64px; background-image:linear-gradient(rgba(10,9,5,0.72), rgba(10,9,5,0.72)), url('book-call-cta.jpg'); background-size:cover; background-position:center; text-align:center;">
+  <div style="max-width:900px; margin:0 auto; position:relative; z-index:1;">
+    <h2 style="font-family:var(--font-b); font-size:clamp(52px,8vw,120px); line-height:0.92; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--white); margin:0 0 24px;">
+      Book a call
     </h2>
-    <p style="font-size:18px; line-height:1.7; color:rgba(255,255,255,0.80); margin:0 auto 38px; max-width:540px; font-family:var(--font-b);">
-      Let&rsquo;s talk about your business and what your site could be doing for it.
+    <p style="font-size:18px; line-height:1.7; color:#ffffff; margin:0 auto 44px; max-width:560px; font-family:var(--font-b);">
+      Ready for a website that brings in clients? Pick a time below and let&rsquo;s talk about your business and what your site could be doing for it.
     </p>
-    <a href="/apply" style="display:inline-block; background:var(--white); color:var(--bg); font-family:var(--font-b); font-size:15px; font-weight:400; letter-spacing:1.5px; text-transform:uppercase; padding:17px 44px; text-decoration:none; transition:background 0.2s, color 0.2s;" onmouseover="this.style.background='var(--warm)'" onmouseout="this.style.background='var(--white)'">Book a Call</a>
+    <div class="cta-cal-embed" style="background:#f9f9f9; padding:12px; max-width:820px; margin:0 auto; text-align:left;">
+      <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3f7weLIrdS08vA7dDkGrErYsgYbVXYzjAzB74F03KjjgZyMBHPLoy1KSpu0jw3EgA6PDUvnRK-?gv=true" style="border:0; display:block; width:100%; min-height:700px;" width="100%" height="700" frameborder="0"></iframe>
+    </div>
   </div>
 </section>
 
@@ -810,6 +858,82 @@ if(_hbtn&&_mnav){
   window.addEventListener('scroll',upd,{passive:true});
   window.addEventListener('resize',upd,{passive:true});
   upd();
+})();
+</script>
+
+<!-- SITE PARALLAX RINGS -->
+<style>
+  body{position:relative;}
+  .site-rings{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:hidden;}
+  .site-rings span{position:absolute;display:block;border:1px solid rgba(71,77,115,0.13);border-radius:50%;}
+</style>
+<div class="site-rings" aria-hidden="true">
+  <span data-speed="0.12" style="top:6%;left:-170px;width:340px;height:340px;"></span>
+  <span data-speed="0.18" style="top:33%;right:-210px;width:440px;height:440px;"></span>
+  <span data-speed="0.10" style="top:57%;left:-130px;width:300px;height:300px;"></span>
+  <span data-speed="0.16" style="top:82%;right:-150px;width:380px;height:380px;"></span>
+</div>
+<script>
+(function(){
+  var layer=document.querySelector('.site-rings');if(!layer)return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var rings=layer.querySelectorAll('span');if(!rings.length)return;
+  var ticking=false;
+  function update(){var y=window.scrollY||window.pageYOffset||0;for(var i=0;i<rings.length;i++){var s=parseFloat(rings[i].getAttribute('data-speed'))||0.14;rings[i].style.transform='translate3d(0,'+(y*s*-1)+'px,0)';}ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){window.requestAnimationFrame(update);ticking=true;}},{passive:true});
+  update();
+})();
+</script>
+<!-- COOL MOBILE MENU (thin-line motif) -->
+<style>
+  .mobile-nav{ background:#f9f9f9 !important; }
+  .mnav-deco{ position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+  .mnav-deco svg{ position:absolute; display:block; }
+  .mnav-deco .r-br{ right:-150px; bottom:-130px; width:460px; height:460px; }
+  .mnav-deco .r-tl{ left:-120px; top:24px; width:300px; height:300px; }
+  .mnav-deco circle{ fill:none; stroke-width:1; stroke-dasharray:var(--c); stroke-dashoffset:var(--c); }
+  .mnav-deco .r-br circle{ stroke:var(--bg,#474D73); stroke-opacity:.28; }
+  .mnav-deco .r-tl circle{ stroke:var(--accent,#AA737D); stroke-opacity:.32; }
+  .mobile-nav.open .mnav-deco circle{ animation:mnav-draw 1s ease forwards; }
+  .mobile-nav.open .mnav-deco circle:nth-child(2){ animation-delay:.12s; }
+  .mobile-nav.open .mnav-deco circle:nth-child(3){ animation-delay:.24s; }
+  @keyframes mnav-draw{ to{ stroke-dashoffset:0; } }
+  .mobile-nav.open .mnav-deco .r-br{ animation:mnav-spin 70s linear infinite; }
+  .mobile-nav.open .mnav-deco .r-tl{ animation:mnav-spin 55s linear infinite reverse; }
+  @keyframes mnav-spin{ to{ transform:rotate(360deg); } }
+
+  .mobile-nav a{ position:relative; z-index:1; }
+  .mobile-nav.open a{ animation:mnav-link .5s cubic-bezier(.2,.7,.2,1) both; }
+  .mobile-nav.open a:nth-of-type(1){ animation-delay:.10s; }
+  .mobile-nav.open a:nth-of-type(2){ animation-delay:.17s; }
+  .mobile-nav.open a:nth-of-type(3){ animation-delay:.24s; }
+  .mobile-nav.open a:nth-of-type(4){ animation-delay:.31s; }
+  .mobile-nav.open a:nth-of-type(5){ animation-delay:.38s; }
+  .mobile-nav.open a:nth-of-type(6){ animation-delay:.45s; }
+  @keyframes mnav-link{ from{ opacity:0; transform:translateX(-20px); } to{ opacity:1; transform:translateX(0); } }
+
+  .mobile-nav a:not(.mobile-nav-cta)::before{ content:""; position:absolute; left:0; top:50%; height:1px; width:0; background:var(--accent,#AA737D); transform:translateY(-50%); }
+  .mobile-nav.open a:not(.mobile-nav-cta)::before{ width:18px; transition:width .5s ease .45s; }
+
+  @media (prefers-reduced-motion: reduce){
+    .mobile-nav.open .mnav-deco circle,.mobile-nav.open .mnav-deco .r-br,.mobile-nav.open .mnav-deco .r-tl,.mobile-nav.open a{ animation:none !important; }
+    .mnav-deco circle{ stroke-dashoffset:0; }
+    .mobile-nav.open a:not(.mobile-nav-cta)::before{ transition:none; }
+  }
+</style>
+<script>
+(function(){
+  var nav=document.querySelector('.mobile-nav'); if(!nav||nav.querySelector('.mnav-deco')) return;
+  var ns='http://www.w3.org/2000/svg';
+  function cluster(cls,rs){
+    var svg=document.createElementNS(ns,'svg'); svg.setAttribute('class',cls); svg.setAttribute('viewBox','0 0 200 200');
+    rs.forEach(function(r){ var c=document.createElementNS(ns,'circle'); c.setAttribute('cx',100); c.setAttribute('cy',100); c.setAttribute('r',r); c.style.setProperty('--c',(2*Math.PI*r).toFixed(1)); svg.appendChild(c); });
+    return svg;
+  }
+  var deco=document.createElement('div'); deco.className='mnav-deco';
+  deco.appendChild(cluster('r-br',[96,70,44]));
+  deco.appendChild(cluster('r-tl',[92,62]));
+  nav.appendChild(deco);
 })();
 </script>
 
