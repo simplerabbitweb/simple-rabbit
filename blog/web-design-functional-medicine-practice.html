@@ -92,7 +92,7 @@ PUBLISHED: June 03, 2026
     .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
     .article-card{display:flex;flex-direction:column;border:1px solid var(--rule-dk);text-decoration:none;color:var(--black);transition:border-color 0.2s;}
     .article-card:hover{border-color:var(--accent);}
-    .article-card-img{aspect-ratio:16/9;overflow:hidden;background:var(--warm);}
+    .article-card-img{aspect-ratio:16/9;overflow:hidden;background:var(--warm);border:1px solid var(--black);}
     .article-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s;}
     .article-card:hover .article-card-img img{transform:scale(1.04);}
     .article-card-body{padding:24px 24px 8px;flex:1;}
@@ -109,6 +109,7 @@ PUBLISHED: June 03, 2026
 }
 </style>
 <style>/*NAVFIX-1024*/@media(max-width:1024px){.nav-links{display:none!important}.hamburger{display:flex!important}}</style>
+<style>/*SR-DESKTOP-NAV*/@media (min-width:1025px){.nav-inner{height:104px;}.nav-inner a img{height:76px!important;max-height:none!important;}.nav-links{gap:44px;}.nav-links a{font-size:15px;}.nav-cta{padding:13px 30px!important;font-size:15px;}}</style>
 </head>
 <body>
 

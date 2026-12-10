@@ -189,6 +189,7 @@
   }
   </script>
 <style>/*NAVFIX-1024*/@media(max-width:1024px){.nav-links{display:none!important}.hamburger{display:flex!important}}</style>
+<style>/*SR-DESKTOP-NAV*/@media (min-width:1025px){.nav-inner{height:104px;}.nav-inner a img{height:76px!important;max-height:none!important;}.nav-links{gap:44px;}.nav-links a{font-size:15px;}.nav-cta{padding:13px 30px!important;font-size:15px;}}</style>
 </head>
 <body>
 
@@ -353,7 +354,7 @@
 <section class="wcu-sec reveal">
   <div class="wcu-grid">
     <div class="wcu-figure on-top">
-      <img src="previews/deramo-mockup-homepage.png" alt="A Simple Rabbit client website shown on desktop and mobile">
+      <img src="wcu-after-launch.jpg" alt="A client viewing her website on a laptop on launch day">
     </div>
     <div class="wcu-text">
       <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
@@ -378,13 +379,10 @@
       <h2 class="wcu-h2">I don&rsquo;t disappear after launch</h2>
       <p>Your monthly care plan starts the day your site launches. Every care plan includes hosting, so you don&rsquo;t need to set up your own. I handle updates, security, backups, and changes on the site, so it doesn&rsquo;t fall out of date.</p>
       <p>And if you want to keep growing on Google, I offer SEO starting at $1,200 a month.</p>
-      <div class="wcu-quote">
-        <p>&ldquo;I get so many clients now from the website search!&rdquo;</p>
-        <cite>Mona Perez</cite>
-      </div>
+      <img src="wcu-review-text.jpg" alt="Client text message: Wow I've had more activity in my website than ever" style="display:block; width:100%; max-width:440px; margin-top:28px; border-radius:8px;">
     </div>
     <div class="wcu-figure">
-      <img src="wcu-after-launch.jpg" alt="A client viewing her maintained website on a laptop after launch">
+      <img src="wcu-after-launch-2.jpg" alt="Leann Frank on a call with a client after their website launch">
     </div>
   </div>
 </section>
@@ -411,7 +409,7 @@
 <section class="wcu-sec reveal">
   <div class="wcu-center">
     <span class="wcu-eb" style="text-align:center;">Good fit</span>
-    <h2 class="wcu-h2">Are we a good fit?</h2>
+    <h2 class="wcu-h2" style="font-family:var(--font-b); font-weight:700; text-transform:uppercase; letter-spacing:-2px; line-height:0.92;">Are we a good fit?</h2>
     <p>I&rsquo;m a good fit if you&rsquo;re doing excellent work and your website doesn&rsquo;t show it yet, and you want someone who designs, builds, and looks after the site for you.</p>
     <p>If you only need a basic informational website, I&rsquo;m probably not your best match. My work is built around getting you found and getting people to reach out, not brochure design.</p>
   </div>
@@ -442,12 +440,22 @@
   </div>
 </section>
 
-<!-- 9 — FINAL CTA (dark) -->
-<section class="wcu-cta reveal">
-  <div class="inner">
-    <h2>Ready for a website that matches the business?</h2>
+<!-- BOOK A CALL CTA BANNER -->
+<style>
+  .sr-cta{ position:relative; padding:clamp(92px,12vw,140px) 64px; text-align:center; background-image:linear-gradient(rgba(10,9,5,0.55), rgba(10,9,5,0.55)), url('/book-call-walking.jpg'); background-size:cover; background-position:center 28%; background-attachment:fixed; border-top:1px solid var(--black); }
+  .sr-cta h2{ font-family:var(--font-b); font-size:clamp(48px,8vw,116px); line-height:0.9; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--white); margin:0 0 22px; }
+  .sr-cta p{ font-family:var(--font-b); font-size:18px; line-height:1.7; color:#fff; margin:0 auto 40px; max-width:540px; }
+  .sr-cta .sr-cta-btn{ display:inline-block; background:var(--white); color:var(--black); font-family:var(--font-b); font-size:15px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:17px 50px; text-decoration:none; transition:background .2s; }
+  .sr-cta .sr-cta-btn:hover{ background:var(--warm); }
+  .sr-cta p.fine{ font-size:14px; color:rgba(255,255,255,0.72); margin:28px auto 0; max-width:520px; }
+  .sr-cta p.fine a{ color:#fff; }
+  @media (max-width:600px){ .sr-cta{ padding:72px 22px; background-attachment:scroll; } }
+</style>
+<section class="sr-cta">
+  <div style="max-width:820px; margin:0 auto; position:relative; z-index:1;">
+    <h2>Book a call</h2>
     <p>Let&rsquo;s talk about your business, what you want the website to do, and whether I&rsquo;m the right fit to build it.</p>
-    <a class="wcu-btn-wt" href="/contact">Book a discovery call</a>
+    <a class="sr-cta-btn" href="/contact">Book a Call</a>
     <p class="fine">Not ready to book? Start with the <a href="/website-wellness-check">Website Wellness Check ($497)</a>, or email <a href="mailto:hello@simplerabbit.studio">hello@simplerabbit.studio</a></p>
   </div>
 </section>
