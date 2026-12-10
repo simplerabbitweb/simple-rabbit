@@ -389,37 +389,50 @@
 
 <style>
   .hero-rings { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
-  .hero-rings span { position:absolute; border-radius:50%; border:1px solid rgba(71,77,115,0.17); }
+  .hero-rings span { position:absolute; border-radius:50%; border:1px solid rgba(71,77,115,0.14); }
+  .hero-sprays { position:absolute; inset:0; z-index:0; pointer-events:none;
+    background:
+      radial-gradient(42% 52% at 88% 16%, rgba(176,181,208,0.70) 0%, rgba(176,181,208,0) 68%),
+      radial-gradient(46% 56% at 96% 72%, rgba(170,115,125,0.34) 0%, rgba(170,115,125,0) 70%),
+      radial-gradient(50% 60% at 66% 100%, rgba(71,77,115,0.26) 0%, rgba(71,77,115,0) 72%),
+      radial-gradient(40% 50% at 8% 94%, rgba(176,181,208,0.30) 0%, rgba(176,181,208,0) 70%);
+  }
+  .hero-col { max-width:640px; }
 </style>
 
 <!-- ════════════════════════════════════════════
      01 — HERO (light)
      ════════════════════════════════════════════ -->
 <section class="hero-inner" style="position:relative; background:#f9f9f9; overflow:hidden; min-height:92vh; display:flex; align-items:center;">
+  <div class="hero-sprays" aria-hidden="true"></div>
   <div class="hero-grain"></div>
   <div class="hero-rings" aria-hidden="true">
     <span data-speed="0.20" style="width:760px; height:760px; top:-280px; right:-220px;"></span>
-    <span data-speed="0.36" style="width:480px; height:480px; top:-140px; right:-40px; border-color:rgba(71,77,115,0.11);"></span>
-    <span data-speed="0.13" style="width:600px; height:600px; bottom:-340px; left:-200px; border-color:rgba(71,77,115,0.13);"></span>
+    <span data-speed="0.13" style="width:600px; height:600px; bottom:-340px; left:-200px;"></span>
   </div>
 
   <div class="hero-text" style="position:relative; z-index:1; width:100%; max-width:none; margin:0 auto; padding:64px;">
+   <div class="hero-col">
 
-    <div class="hero-eyebrow" style="display:flex; align-items:center; gap:18px; margin-bottom:40px;">
-      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Simple Rabbit &middot; Design Studio</span>
-      <span class="hero-eyebrow-line" style="flex:1; max-width:200px; height:1px; background:var(--black);"></span>
+    <div class="hero-eyebrow" style="display:flex; align-items:center; gap:18px; margin-bottom:34px;">
+      <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); white-space:nowrap;">Simple Rabbit &middot; New Jersey</span>
+      <span class="hero-eyebrow-line" style="flex:1; max-width:120px; height:1px; background:var(--black);"></span>
     </div>
 
-    <h1 class="hero-h1" style="font-family:var(--font-d); font-size:clamp(44px,6.8vw,104px); line-height:0.95; letter-spacing:-3px; color:var(--black); font-weight:300; margin-bottom:44px;">
-      <span style="color:var(--bg);">Websites and digital marketing</span> for wellness brands and professional service businesses.
+    <h1 class="hero-h1" style="font-family:var(--font-b); font-weight:700; text-transform:uppercase; font-size:clamp(44px,6.4vw,96px); line-height:0.88; letter-spacing:-3px; color:var(--black); margin-bottom:24px;">
+      Websites <em style="font-family:var(--font-d); font-style:italic; text-transform:none; font-weight:400; letter-spacing:-1px; color:var(--bg);">&amp;</em> digital marketing
     </h1>
 
-    <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:40px; flex-wrap:wrap;">
-      <p style="font-size:19px; line-height:1.75; color:var(--black); max-width:520px; font-weight:400;">
-        Simple Rabbit designs clean, modern websites and brands, plus the SEO to get them found, with a specialty in functional medicine and women&rsquo;s health.
-      </p>
-      <a href="/contact" class="btn-dk" style="flex-shrink:0;">Book a Call</a>
-    </div>
+    <p class="hero-sub" style="font-family:var(--font-d); font-style:italic; font-size:clamp(22px,2.6vw,38px); line-height:1.16; color:var(--black); max-width:20ch; margin-bottom:34px;">
+      for wellness brands and professional service businesses.
+    </p>
+
+    <p style="font-size:18px; line-height:1.75; color:var(--black); max-width:500px; font-weight:400; margin-bottom:36px;">
+      Simple Rabbit designs clean, modern websites and brands, plus the SEO to get them found, with a specialty in functional medicine and women&rsquo;s health.
+    </p>
+    <a href="/contact" class="btn-dk">Book a Call</a>
+
+   </div>
   </div>
 </section>
 
