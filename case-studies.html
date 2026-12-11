@@ -157,7 +157,7 @@
       transition: border-color 0.2s, transform 0.25s;
     }
     .card:hover { border-color: rgba(0,0,0,0.18); transform: translateY(-3px); }
-    .card-img { aspect-ratio: 16/10; overflow: hidden; background: var(--warm); border: 1px solid var(--black); }
+    .card-img { aspect-ratio: 16/10; overflow: hidden; background: var(--warm); }
     .card-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.5s ease; }
     .card:hover .card-img img { transform: scale(1.04); }
     .card-body { padding: 32px; flex: 1; }
@@ -224,7 +224,7 @@
 }
 </style>
 <style>/*NAVFIX-1024*/@media(max-width:1024px){.nav-links{display:none!important}.hamburger{display:flex!important}}</style>
-<style>/*SR-DESKTOP-NAV*/@media (min-width:1025px){.nav-inner{height:104px;}.nav-inner a img{height:76px!important;max-height:none!important;}.nav-links{gap:44px;}.nav-links a{font-size:15px;}.nav-cta{padding:13px 30px!important;font-size:15px;}}</style>
+<style>/*SR-DESKTOP-NAV*/@media (min-width:1025px){.nav-inner{height:104px;}.nav-inner a img{height:76px!important;max-height:none!important;}.nav-links{gap:40px;}.nav-links a{font-size:15px;}.nav-cta{padding:13px 30px!important;font-size:15px;}}@media (max-width:600px){footer nav{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:start!important;text-align:left!important;gap:18px 22px!important;}}</style>
 </head>
 <body>
 
@@ -232,10 +232,11 @@
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/" aria-label="Simple Rabbit" style="display:flex;align-items:center;text-decoration:none;"><img src="/logo.png" alt="Simple Rabbit" style="height:60px;width:auto;display:block;"></a>
+    <a href="/" aria-label="Simple Rabbit" style="display:flex;align-items:center;text-decoration:none;"><img src="/logo.png?v=2" alt="Simple Rabbit" style="height:60px;width:auto;display:block;"></a>
     <div class="nav-links">
       <a href="/portfolio">Portfolio</a>
       <a href="/about">About</a>
+      <a href="/why-choose-simple-rabbit">Why Choose Us</a>
       <a href="/contact" class="nav-cta" style="white-space:nowrap;">Book a Call</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -244,6 +245,7 @@
 <div class="mobile-nav" id="mobile-nav">
   <a href="/portfolio">Portfolio</a>
   <a href="/about">About</a>
+  <a href="/why-choose-simple-rabbit">Why Choose Us</a>
   <a href="/contact" class="mobile-nav-cta">Book a Call</a>
 </div>
 
@@ -344,7 +346,7 @@
 <!-- BOOK A CALL CTA BANNER -->
 <style>
   .sr-cta{ position:relative; padding:clamp(92px,12vw,140px) 64px; text-align:center; background-image:linear-gradient(rgba(10,9,5,0.55), rgba(10,9,5,0.55)), url('/book-call-walking.jpg'); background-size:cover; background-position:center 28%; background-attachment:fixed; border-top:1px solid var(--black); }
-  .sr-cta h2{ font-family:var(--font-b); font-size:clamp(48px,8vw,116px); line-height:0.9; letter-spacing:-3px; font-weight:700; text-transform:uppercase; color:var(--white); margin:0 0 22px; }
+  .sr-cta h2{ font-family:var(--font-d); font-size:clamp(52px,9vw,150px); line-height:0.95; letter-spacing:-3px; font-weight:300; color:var(--white); margin:0 0 22px; }
   .sr-cta p{ font-family:var(--font-b); font-size:18px; line-height:1.7; color:#fff; margin:0 auto 40px; max-width:540px; }
   .sr-cta .sr-cta-btn{ display:inline-block; background:var(--white); color:var(--black); font-family:var(--font-b); font-size:15px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:17px 50px; text-decoration:none; transition:background .2s; }
   .sr-cta .sr-cta-btn:hover{ background:var(--warm); }
