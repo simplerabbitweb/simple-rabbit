@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3NSS9Z26P"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W3NSS9Z26P');</script>
+  <script>
+    /* Conversion: landing on this page = a completed Website Wellness Check purchase.
+       Fire once per browser session so a refresh doesn't double-count. */
+    (function(){
+      try{
+        if(!sessionStorage.getItem('wcPurchaseTracked')){
+          sessionStorage.setItem('wcPurchaseTracked','1');
+          if(typeof gtag==='function'){
+            gtag('event','wellness_check_purchase',{value:497,currency:'USD'});
+          }
+        }
+      }catch(e){
+        if(typeof gtag==='function'){gtag('event','wellness_check_purchase',{value:497,currency:'USD'});}
+      }
+    })();
+  </script>
   <title>You're In | Website Wellness Check | Simple Rabbit</title>
   <meta name="description" content="Thanks for booking your Website Wellness Check. One quick step, then I get to work.">
   <meta name="robots" content="noindex, nofollow">
@@ -153,6 +169,7 @@
           headers: { 'Accept': 'application/json' }
         });
         if (res.ok) {
+          if (typeof gtag === 'function') { gtag('event', 'wellness_check_intake_submitted'); }
           document.getElementById('wc-form-block').style.display = 'none';
           document.getElementById('wc-success').style.display = 'block';
           window.scrollTo({ top: 0, behavior: 'smooth' });
