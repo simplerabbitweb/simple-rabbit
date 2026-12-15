@@ -136,7 +136,7 @@
             <label class="wc-flabel" for="notes">Anything specific you want me to look at? <span style="color:var(--mid-lt);font-weight:400;">(optional)</span></label>
             <textarea class="wc-input" id="notes" name="notes" placeholder="A page that isn&rsquo;t working, a concern you have, a goal for the site&hellip;"></textarea>
           </div>
-          <button type="submit" class="wc-btn" id="wc-submit">Send my details &rarr;</button>
+          <button type="submit" class="wc-btn" id="wc-submit">Send my details &rarr;&#xFE0E;</button>
         </form>
       </div>
 
@@ -175,12 +175,12 @@
           window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
           btn.disabled = false;
-          btn.textContent = 'Send my details →';
+          btn.textContent = 'Send my details →︎';
           alert('Something went wrong. Please try again or email hello@simplerabbit.studio.');
         }
       } catch (err) {
         btn.disabled = false;
-        btn.textContent = 'Send my details →';
+        btn.textContent = 'Send my details →︎';
         alert('Something went wrong. Please try again or email hello@simplerabbit.studio.');
       }
     });
