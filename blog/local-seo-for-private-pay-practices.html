@@ -62,6 +62,16 @@ PUBLISHED: July 25, 2026
     .back-link{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mid-lt);text-decoration:none;font-family:var(--font-b);transition:color 0.2s;}
     .back-link:hover{color:var(--black);}
     .article-title{font-size:clamp(34px,5vw,62px);line-height:1.05;letter-spacing:-2px;font-weight:400;color:var(--black);margin-bottom:24px;}
+    /* Full-bleed featured-image hero: dark overlay, white eyebrow/title/dek on top */
+    .article-hero{position:relative;min-height:clamp(500px,80vh,820px);display:flex;align-items:flex-end;background-size:cover;background-position:center;padding:140px 64px 72px;}
+    .article-hero-inner{max-width:800px;margin:0 auto;width:100%;}
+    .article-hero .article-title{color:var(--white);margin-bottom:24px;text-shadow:0 1px 30px rgba(0,0,0,0.25);}
+    .article-eyebrow{display:block;font-family:var(--font-b);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--white);margin-bottom:20px;}
+    .article-dek{font-size:clamp(17px,1.5vw,20px);line-height:1.7;color:rgba(255,255,255,0.90);max-width:640px;margin:0;}
+    .back-link-light{color:rgba(255,255,255,0.80);}
+    .back-link-light:hover{color:var(--white);}
+    @media(max-width:600px){.article-hero{min-height:clamp(420px,70vh,640px);padding:110px 24px 48px;}}
+
     .article-body{font-size:18px;line-height:1.85;color:#3a3530;max-width:720px;}
     .article-body h2{font-size:clamp(24px,2.5vw,32px);line-height:1.2;margin:56px 0 20px;color:var(--black);}
     .article-body h3{font-size:clamp(18px,2vw,24px);line-height:1.3;margin:40px 0 16px;color:var(--black);}
@@ -143,20 +153,15 @@ PUBLISHED: July 25, 2026
   <a href="/contact" class="mobile-nav-cta" data-book>Book a Call</a>
 </div>
 
-<!-- ARTICLE HERO -->
-<section style="padding:80px 64px 64px; background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
-  <div style="max-width:800px; margin:0 auto;">
-    <a href="/articles" class="back-link" style="margin-bottom:40px; display:inline-flex;">&larr;&#xFE0E; All articles</a>
-    <span style="display:block; font-family:var(--font-b); font-size:11px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--black); margin-bottom:20px;">Local SEO</span>
+<!-- ARTICLE HERO (full-bleed featured image + dark overlay, white text) -->
+<section class="article-hero" style="background-image:linear-gradient(rgba(10,9,5,0.28), rgba(10,9,5,0.72)), url('../previews/local-seo-for-private-pay-practices.jpg');">
+  <div class="article-hero-inner">
+    <a href="/articles" class="back-link back-link-light" style="margin-bottom:32px; display:inline-flex;">&larr;&#xFE0E; All articles</a>
+    <span class="article-eyebrow">Local SEO</span>
     <h1 class="article-title">Local SEO for Private-Pay Practices: The Step-by-Step Playbook</h1>
-    <p style="font-size:18px; line-height:1.7; color:var(--mid-lt); max-width:640px;">Nine steps, in order. Work through them and your private-pay practice starts showing up when the right woman in your area searches for what you do.</p>
+    <p class="article-dek">Nine steps, in order. Work through them and your private-pay practice starts showing up when the right woman in your area searches for what you do.</p>
   </div>
 </section>
-
-<!-- HERO IMAGE -->
-<div style="background:#f9f9f9; border-bottom:1px solid var(--rule-dk);">
-  <img src="../previews/local-seo-for-private-pay-practices.jpg" alt="A private-pay women's health practice website ranking in local Google search" style="width:100%; max-height:480px; object-fit:cover; object-position:top center; display:block;">
-</div>
 
 <!-- ARTICLE BODY -->
 <section style="padding:80px 64px; background:#f9f9f9;">
