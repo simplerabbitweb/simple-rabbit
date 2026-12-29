@@ -90,12 +90,6 @@
     }
     .port-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
     .port-item:hover .port-img img { transform: scale(1.03); }
-    /* Stationery horizontal scroller + large sans arrow */
-    .port-scroll { display:flex; gap:32px; overflow-x:auto; scroll-snap-type:x proximity; padding-bottom:10px; -webkit-overflow-scrolling:touch; scrollbar-width:thin; scrollbar-color:var(--rule-dk) transparent; }
-    .port-scroll > .port-item { flex:0 0 clamp(280px, 31%, 440px); scroll-snap-align:start; }
-    .stat-arrow { align-self:center; font-family:var(--font-b); font-size:clamp(40px,4.5vw,64px); font-weight:300; line-height:1; color:var(--black); background:none; border:0; cursor:pointer; padding:0; transition:transform .25s ease; }
-    .stat-arrow:hover { transform:translateX(8px); }
-    @media (max-width:600px){ .port-scroll > .port-item { flex:0 0 80%; } }
     .port-placeholder {
       width: 100%;
       height: 100%;
@@ -402,16 +396,9 @@
       <span style="font-family:var(--font-b); font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--black);">03</span>
       <h2 style="font-family:var(--font-d); font-size:clamp(26px,2.5vw,38px); font-weight:300; letter-spacing:-1px; color:var(--black);">Stationery</h2>
       <div style="flex:1; height:1px; background:var(--rule-dk);"></div>
-      <button class="stat-arrow" type="button" aria-label="Scroll stationery right" onclick="document.getElementById('statScroll').scrollBy({left: Math.min(window.innerWidth*0.6, 520), behavior:'smooth'});">&rarr;&#xFE0E;</button>
     </div>
 
-    <div class="port-scroll" id="statScroll">
-
-      <div class="port-item">
-        <div class="port-img">
-          <img src="portfolio-images/Milli-Business-Card.jpg" alt="MILLI Health &amp; Wellness business card for Lisa Milli, PhD, WHNP-BC" style="width:100%; height:100%; object-fit:cover;">
-        </div>
-      </div>
+    <div class="port-grid">
 
       <div class="port-item">
         <div class="port-img">
