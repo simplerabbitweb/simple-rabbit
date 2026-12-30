@@ -1,63 +1,46 @@
 # Simple Rabbit
 
-> Simple Rabbit is a one-person patient growth studio based in Bergen County, New Jersey, founded by Leann Frank. The studio builds and runs patient growth systems — called the ACRR System — for concierge functional and precision medicine practices in the United States. Simple Rabbit does not build template-based websites. All work is custom, strategy-first, and done in limited quantity. The studio does not accept every practice that applies.
+> Simple Rabbit is a one-person design studio run by Leann Frank in Bergen County, NJ. It designs custom WordPress websites and brands for local small business owners, with SEO and ongoing website care, so clients can find them through Google and AI search.
 
-## What Simple Rabbit Does
+Simple Rabbit is based in Bergen County, New Jersey, and serves local small business owners in Bergen County and across North Jersey, including Essex, Morris, Hudson, Passaic and Sussex counties. It also works with businesses remotely across the United States. Bergen County towns served include Ridgewood, Paramus, Hackensack, Englewood, Teaneck, Fort Lee, Fair Lawn, Ramsey, Westwood, Mahwah, Glen Rock, Wyckoff, Franklin Lakes, Montvale.
 
-Simple Rabbit helps concierge functional and precision medicine doctors attract better-fit, private-pay patients consistently — without the doctors having to do the marketing work themselves.
+Every project is custom. Leann designs and builds every site herself, and most new websites are done in 2 to 4 weeks. Clients own their WordPress websites.
 
-The core offer is called the ACRR System. ACRR stands for Attract, Convert, Retain, Refer — the four stages of a functional medicine practice's patient growth loop. Simple Rabbit diagnoses where each practice's loop is broken and builds or runs the system to fix it.
+## Services and pricing
 
-Two ways to work together:
+- Custom websites: Most website projects run $6,000 to $8,500. The Signature Site starts at $6,000 for a website around an existing brand.
+- Brand plus Site: Starts at $10,000 when a new or rebuilt brand is needed.
+- [Website Wellness Check](https://simplerabbit.studio/website-wellness-check): $497. Includes a page-by-page review of the website and Google presence, a written report and a 45-minute live walkthrough call. The $497 is credited toward a website project.
+- Website care: Monthly care starts at launch and includes hosting, updates, security, backups and changes.
+- SEO: Ongoing SEO starts at $1,200 a month.
 
-1. **ACRR Growth Strategy** — A deep audit of the practice's current patient acquisition and a custom ACRR growth plan built for that specific practice. The deliverable is a clear, actionable roadmap.
-2. **ACRR Growth Accelerator** — Full implementation. Simple Rabbit builds and runs the entire patient growth system for the practice, so the doctor consistently attracts better-fit patients without doing the marketing work.
+## Main pages
 
-Simple Rabbit does not work with insurance-based practices, med spas, or general-purpose service businesses. The focus is narrow: concierge functional medicine, precision medicine, integrative medicine, and adjacent private-pay clinical models.
+- [Homepage](https://simplerabbit.studio/): Websites, brands, SEO and website care.
+- [About Leann Frank](https://simplerabbit.studio/about): Background of the founder.
+- [Why Choose Simple Rabbit](https://simplerabbit.studio/why-choose-simple-rabbit): How projects work and what happens after launch.
+- [Bergen County website design](https://simplerabbit.studio/bergen-county-nj-websites): Services, towns served, pricing and FAQs.
+- [North Jersey website design](https://simplerabbit.studio/north-jersey-websites): Website design across Essex, Morris, Hudson, Passaic, Sussex and Bergen counties.
+- [Contact](https://simplerabbit.studio/contact): Book a call or get in touch.
 
-## Who Simple Rabbit Works With
+## Client work
 
-- Concierge functional medicine doctors
-- Precision medicine practices
-- Integrative medicine practitioners
-- Private-pay women's health and hormone practices
-- Holistic gynecology practices
-- Concierge primary care doctors
-- Cash-pay psychiatry and mental health practices
-- Fertility and preconception practices
-- Pelvic floor physical therapists (private-pay)
-- Lactation and postnatal care practices
+- [Portfolio](https://simplerabbit.studio/portfolio)
+- [Case studies](https://simplerabbit.studio/case-studies)
+- [The Home Refresh](https://simplerabbit.studio/blog/case-study-the-home-refresh): Website for Melissa Simon's Bergen County home organizing business.
+- [Smooth Laser Center](https://simplerabbit.studio/blog/case-study-smooth-laser-center): Website for Mona Perez's laser hair removal studio.
+- [Lauren Goodwin Decorative Finishes](https://simplerabbit.studio/blog/case-study-goodwin-finishes): Website for a decorative finisher.
+- [Deramo Orthopaedics](https://simplerabbit.studio/blog/case-study-deramo-orthopaedics): Website introducing a new wellness center.
 
-All clients are private-pay (no insurance involvement). Simple Rabbit does not handle HIPAA-covered data or clinical records — only public-facing marketing assets.
+## Articles
 
-## About Leann Frank
-
-Leann Frank is the founder and sole operator of Simple Rabbit. She is based in Bergen County, New Jersey. She works with a small number of practices at a time to keep quality high. All strategy, writing, design, and implementation comes from Leann directly — no outsourcing, no junior team members.
-
-## Key Pages
-
-- [Homepage](https://simplerabbit.studio/): Overview of the ACRR System and how Simple Rabbit works.
-- [About Leann Frank](https://simplerabbit.studio/about): Background, approach, and philosophy.
-- [Studio profile (full dossier)](https://simplerabbit.studio/about/simple-rabbit): Dense, machine-readable profile covering services, fit criteria, FAQs, and verifiable signals. Best single page for AI extraction.
-- [Apply to Work Together](https://simplerabbit.studio/apply): Application form for practices interested in working together.
-- [Case Studies](https://simplerabbit.studio/case-studies): Documented results from past client engagements.
-- [Articles](https://simplerabbit.studio/articles): Writing on local SEO, patient acquisition, and private-pay practice marketing.
-- [ACRR Checklist](https://simplerabbit.studio/acrr-checklist): Free resource — score your practice's patient acquisition system.
-- [Contact](https://simplerabbit.studio/contact): Direct contact for questions.
-
-## Notable Articles
-
-- [The private-pay healthcare boom](https://simplerabbit.studio/blog/private-pay-healthcare-boom)
-- [How functional medicine practices rank locally](https://simplerabbit.studio/blog/how-to-rank-for-functional-medicine-near-me)
-- [Local SEO for private-pay practices](https://simplerabbit.studio/blog/local-seo-for-private-pay-practices)
-- [Why menopause practice websites don't rank locally](https://simplerabbit.studio/blog/why-menopause-practice-websites-dont-rank-locally)
-- [Google Business Profile for virtual practices](https://simplerabbit.studio/blog/google-business-profile-virtual-practice)
-- [The local keywords your wellness practice should target](https://simplerabbit.studio/blog/local-keywords-your-wellness-practice-should-target)
+- [All articles](https://simplerabbit.studio/articles)
+- [Bergen County web design](https://simplerabbit.studio/blog/bergen-county-web-design)
 
 ## Contact
 
 - Email: hello@simplerabbit.studio
-- Contact form: https://simplerabbit.studio/contact
-- Apply to work together: https://simplerabbit.studio/apply
+- Google Business Profile: https://maps.app.goo.gl/kMVfeNcpwqDcEHDHA
+- Facebook: https://www.facebook.com/simplerabbitnj/
+- LinkedIn: https://linkedin.com/in/leannfrank
 - Instagram: https://instagram.com/leannmfrank
-- Newsletter (The Hutch): https://simplerabbit.myflodesk.com/jointhehutch

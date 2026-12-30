@@ -9,12 +9,24 @@ DirectorySlash Off
 # --- Serve /about from about.html (directory shadowing fix) ---
 RewriteRule ^about/?$ /about.html [L]
 
+# --- Redirect old /about/simple-rabbit studio profile (stale pricing) to /about ---
+RewriteRule ^about/simple-rabbit(\.html)?/?$ /about [R=301,L]
+
 # --- Serve /portfolio from portfolio.html (directory shadowing fix) ---
 RewriteRule ^portfolio/?$ /portfolio.html [L]
 
 # --- Redirect merged/deleted blog posts ---
 RewriteRule ^blog/local-seo-for-private-practices/?$ /blog/local-seo-for-private-pay-practices [R=301,L]
 RewriteRule ^blog/why-private-pay-physicians-asking-about-email/?$ /blog/why-private-practices-asking-about-email [R=301,L]
+
+# --- Redirect removed health/practice posts (AI-visibility repositioning 2026-12-29) ---
+RewriteRule ^blog/how-to-market-a-functional-medicine-practice(\.html)?/?$ /blog/how-to-drive-traffic-to-your-website [R=301,L]
+RewriteRule ^blog/how-to-rank-for-functional-medicine-near-me(\.html)?/?$ /blog/local-seo-bergen-county [R=301,L]
+RewriteRule ^blog/web-design-functional-medicine-practice(\.html)?/?$ /blog/bergen-county-web-design [R=301,L]
+RewriteRule ^blog/leaving-insurance-private-pay-practice(\.html)?/?$ /blog/charge-more-better-website [R=301,L]
+RewriteRule ^blog/private-pay-healthcare-boom(\.html)?/?$ /articles [R=301,L]
+RewriteRule ^blog/menopause-hormone-practice-website-design(\.html)?/?$ /bergen-county-nj-websites [R=301,L]
+RewriteRule ^blog/why-menopause-practice-websites-dont-rank-locally(\.html)?/?$ /blog/local-seo-bergen-county [R=301,L]
 
 # --- Redirect /audit + old /website-audit + old /blind-spot-breakdown to /website-wellness-check ---
 RewriteRule ^audit$ /website-wellness-check [R=301,L]
